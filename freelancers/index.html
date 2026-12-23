@@ -1,0 +1,57 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>فريلانسرز — خدمات بمشروع وسعر واضح | وظيفة</title>
+<meta name="description" content="فريلانسرز في التصميم والبرمجة والترجمة والكتابة والمونتاج والتسويق، بسعر ومدة تسليم واضحة، وطلب مباشر من العميل.">
+<link rel="canonical" href="https://khabeeralbeit.github.io/wazeefa/freelancers/">
+<meta property="og:title" content="فريلانسرز — خدمات بمشروع وسعر واضح | وظيفة">
+<meta property="og:description" content="فريلانسرز في التصميم والبرمجة والترجمة والكتابة والمونتاج والتسويق، بسعر ومدة تسليم واضحة، وطلب مباشر من العميل.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f6b5c">
+<link rel="manifest" href="/wazeefa/manifest.webmanifest">
+<link rel="icon" href="/wazeefa/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/wazeefa/icons/icon-192.png">
+<link rel="stylesheet" href="/wazeefa/assets/styles.css">
+
+
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/wazeefa/"><span class="logo">و</span><span>وظيفة</span></a>
+  <nav class="mainnav"><a href="/wazeefa/">الرئيسية</a><a href="/wazeefa/jobs/workers/">وظايف عمال وحرفيين</a><a href="/wazeefa/jobs/from-home/">وظايف من البيت</a><a href="/wazeefa/jobs/remote/">وظايف عن بعد</a><a href="/wazeefa/jobs/abroad/">وظايف بالخارج</a><a href="/wazeefa/training/">كورسات تدريب</a><a href="/wazeefa/freelancers/">فريلانسرز</a></nav>
+  <div class="acct"><a class="btn ghost" href="/wazeefa/app/#/login">دخول</a><a class="btn primary" href="/wazeefa/app/#/signup">حساب جديد</a></div>
+</header>
+<main><div class="wrap">
+      <h1>فريلانسرز</h1>
+      <div class="card"><p class="pre">الفريلانسر بيعرض خدمة بسعر ومدة تسليم، والعميل بيطلبه مباشرة من غير وسيط طويل. هنا بتلاقي ناس بتشتغل بالمشروع في التصميم، البرمجة، الترجمة، الكتابة، المونتاج، والتسويق.
+
+لو انت فريلانسر: اعمل حساب واعرض خدمتك، وطلبات العملاء بتوصلك في لوحتك.</p></div>
+      <div id="svc"><div class="spinner">بيحمّل الخدمات…</div></div>
+      <div class="card" style="text-align:center"><h2>اعرض خدمتك</h2><p class="muted">مجاني في النسخة الأولى.</p><a class="btn primary" href="/wazeefa/app/#/signup">اعمل حساب فريلانسر</a></div>
+    </div>
+    <script>
+    (async()=>{
+      const box=document.getElementById('svc');
+      try{
+        const r=await fetch('https://cbbjiucmzadwrrejamxs.supabase.co/rest/v1/services?status=eq.active&select=title,category,description,price,currency,delivery_days,country,city&order=created_at.desc&limit=60',{headers:{apikey:'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNiYmppdWNtemFkd3JyZWphbXhzIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc5ODAyMzk0MiwiZXhwIjoyMTEzNTk5OTQyfQ.t3kqo4cX-GHlgv893evV8GjU-eG749cPkmHo_7DBuXM',Authorization:'Bearer eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6ImNiYmppdWNtemFkd3JyZWphbXhzIiwicm9sZSI6InNlcnZpY2Vfcm9sZSIsImlhdCI6MTc5ODAyMzk0MiwiZXhwIjoyMTEzNTk5OTQyfQ.t3kqo4cX-GHlgv893evV8GjU-eG749cPkmHo_7DBuXM'}});
+        const rows=await r.json();
+        if(!rows.length){box.innerHTML='<div class="empty"><b>لسه مفيش خدمات معروضة</b><p>كن أول واحد يعرض خدمته.</p></div>';return}
+        box.innerHTML='<div class="list">'+rows.map(s=>'<div class="card"><div class="jobtop"><h3>'+esc(s.title)+'</h3><span class="badge">'+(s.price?esc(s.price+' '+s.currency):'حسب الاتفاق')+'</span></div><p class="muted">'+esc([s.city,s.delivery_days?s.delivery_days+' يوم تسليم':''].filter(Boolean).join(' · '))+'</p>'+(s.description?'<p class="pre">'+esc(s.description)+'</p>':'')+'</div>').join('')+'</div>';
+      }catch(e){box.innerHTML='<div class="err">تعذّر تحميل الخدمات دلوقتي.</div>'}
+      function esc(s){return String(s==null?'':s).replace(/[&<>"]/g,m=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[m]))}
+    })();
+    </script></main>
+<footer class="foot">
+  <div><b>وظيفة</b> — وظايف مصر والخليج — بوسيط بشري
+    <p class="muted">إحنا وسيط بين الباحث والشركة: بنعرض الوظايف وبنوصّل طلبات المتقدمين. التواصل: <a href="mailto:ahmedhr.business@gmail.com">ahmedhr.business@gmail.com</a></p>
+  </div>
+  <div class="cols">
+    <div><b>أقسام</b><a href="/wazeefa/">الرئيسية</a><a href="/wazeefa/jobs/workers/">وظايف عمال وحرفيين</a><a href="/wazeefa/jobs/from-home/">وظايف من البيت</a><a href="/wazeefa/jobs/remote/">وظايف عن بعد</a><a href="/wazeefa/jobs/abroad/">وظايف بالخارج</a><a href="/wazeefa/training/">كورسات تدريب</a><a href="/wazeefa/freelancers/">فريلانسرز</a></div>
+    <div><b>مجالات</b><a href="/wazeefa/jobs/health/">طبي وصحة</a><a href="/wazeefa/jobs/contracting/">مقاولات</a><a href="/wazeefa/jobs/education/">مدارس وتعليم</a><a href="/wazeefa/jobs/maintenance/">صيانة وأجهزة منزلية</a><a href="/wazeefa/jobs/hr/">موارد بشرية وتوظيف</a><a href="/wazeefa/jobs/restaurants/">مطاعم وكافيهات</a></div>
+    <div><b>قانوني</b><a href="/wazeefa/privacy/">سياسة الخصوصية</a><a href="/wazeefa/terms/">الشروط</a><a href="/wazeefa/about/">عن المنصة</a></div>
+  </div>
+</footer>
+<script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('/wazeefa/sw.js').catch(()=>{}))}</script>
+</body></html>

@@ -58,6 +58,7 @@ function head({title, desc, canonical}){
 <link rel="apple-touch-icon" href="/wazeefa/icons/icon-192.png">
 <link rel="stylesheet" href="/wazeefa/assets/styles.css">
 <link rel="stylesheet" href="/wazeefa/assets/training.css">
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4118549984665069" crossorigin="anonymous"></script>
 </head>
 <body>
 <header class="top">
@@ -82,11 +83,28 @@ const FOOT = `<footer class="foot">
 </body></html>
 `;
 
+const ADS_CLIENT = 'ca-pub-4118549984665069';
+function adSlot(kind){
+  const h = kind==='top' ? 300 : 280;
+  return `<div class="ad-slot" style="min-height:${h}px" data-ad="${kind}">
+    <span class="ad-lbl">إعلان</span>
+    <ins class="adsbygoogle" style="display:block;width:100%;height:${h-30}px"
+         data-ad-client="${ADS_CLIENT}" data-ad-format="auto" data-full-width-responsive="true"></ins>
+  </div>`;
+}
+
 function page({file, title, desc, canonical, body}){
-  const html = head({title, desc, canonical}) + '<main>' + body + '</main>' + FOOT;
+  let b = body;
+  b = b.replace('</h1>', '</h1>' + adSlot('top'));
+  if (b.includes('<div class="note">')) b = b.replace('<div class="note">', adSlot('mid') + '<div class="note">');
+  else b = b.replace('<p class="src">آخر تحديث', adSlot('mid') + '<p class="src">آخر تحديث');
+  b = b + '<div class="wrap">' + adSlot('bottom') + '</div>';
+  const html = head({title, desc, canonical}) + '<main>' + b + '</main>' + FOOT;
+  // تشغيل الوحدات الإعلانية
+  const htmlAds = html.replace('</body>', `<script>(function(){var a=document.querySelectorAll('ins.adsbygoogle');for(var i=0;i<a.length;i++){try{(adsbygoogle=window.adsbygoogle||[]).push({});}catch(e){}}})();</script></body>`);
   const p = path.join(ROOT, file);
   fs.mkdirSync(path.dirname(p), {recursive:true});
-  fs.writeFileSync(p, html);
+  fs.writeFileSync(p, htmlAds);
   return p;
 }
 
@@ -170,7 +188,7 @@ for (const c of DATA.companies){
     x.slug = c.slug + '-' + String(i+1).padStart(2,'0');
     x.company = c;
     x.field = x.field || fieldOf(x, c);
-    x.accred = accredOf(x);
+    x.accred = x.accred || accredOf(x);
     if (c.fields && x.field && !c.fields.includes(x.field)) c.fields.push(x.field);
     allCourses.push(x);
   });

@@ -2546,6 +2546,593 @@
      "field": "mba"
     }
    ]
+  },
+  {
+   "slug": "acad",
+   "name": "المركز العربي للاستشارات والتنمية",
+   "latin": "ACAD",
+   "type": "شركة تدريب واستشارات",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "الجيزة",
+   "address": "٢٧ شارع الأحرار، الدقي، الجيزة",
+   "phones": [
+    "+20237611293",
+    "+20237620112"
+   ],
+   "emails": [
+    "acad@acadegypt.com"
+   ],
+   "site": "https://www.acadegypt.com/",
+   "specialities": [
+    "موارد بشرية",
+    "تطوير إداري"
+   ],
+   "fields": [
+    "hr",
+    "corporate"
+   ],
+   "services": [
+    "برامج شهادات الموارد البشرية الأمريكية",
+    "دورات إدارية",
+    "تدريب في القاهرة ودبي وإسطنبول وكوالالمبور ولندن وباريس ولوس أنجلوس"
+   ],
+   "about": "شركة استشارات وتدريب مقرها الدقي بالجيزة، ومعتمدة من جمعية إدارة الموارد البشرية الأمريكية لتقديم ساعات تطوير مهني لشهاداتها، وتقدّم برامجها في القاهرة ودبي وإسطنبول وكوالالمبور ولندن ولوس أنجلوس وباريس.",
+   "sources": [
+    {
+     "label": "صفحة شهادات الموارد البشرية",
+     "url": "https://www.acadegypt.com/en/categories/shrm-cp-shrm-scp"
+    }
+   ],
+   "courses": [
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية المعتمد",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "جمعية إدارة الموارد البشرية",
+     "accred": "shrm",
+     "field": "hr",
+     "about": "برنامج تحضير لشهادة المحترف المعتمد في الموارد البشرية، ولمدة ٢٥ ساعة تطوير مهني معتمدة من الجمعية.",
+     "source": "https://www.acadegypt.com/en/categories/shrm-cp-shrm-scp"
+    },
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية المتقدم",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "جمعية إدارة الموارد البشرية",
+     "accred": "shrm",
+     "field": "hr",
+     "about": "برنامج تحضير لشهادة المحترف المتقدم في الموارد البشرية.",
+     "source": "https://www.acadegypt.com/en/categories/shrm-cp-shrm-scp"
+    }
+   ]
+  },
+  {
+   "slug": "egycham",
+   "name": "إيجي تشامبر للتدريب",
+   "latin": "EgyCham",
+   "type": "شركة تدريب",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "القاهرة",
+   "address": "كايرو بيزنس هَب، التجمع الأول، القاهرة الجديدة — وفرع في مدينة نصر — ومكتب في دبي",
+   "phones": [
+    "+201023336885",
+    "+201023336881",
+    "+971555222744"
+   ],
+   "emails": [],
+   "site": "https://egy-cham.org/",
+   "specialities": [
+    "موارد بشرية",
+    "تطوير إداري"
+   ],
+   "fields": [
+    "hr"
+   ],
+   "services": [
+    "برامج تحضير شهادات الموارد البشرية الدولية",
+    "دبلومات معتمدة",
+    "تقسيط عبر شركات الدفع"
+   ],
+   "about": "جهة تدريب في القاهرة الجديدة ومدينة نصر، ولها مكتب في دبي، وتقدّم برنامج تحضير لشهادات معهد شهادات الموارد البشرية الأمريكي، وتتيح التقسيط عبر شركات دفع معروفة.",
+   "sources": [
+    {
+     "label": "صفحة شهادات الموارد البشرية",
+     "url": "https://egy-cham.org/en/training/hrci-certifications"
+    }
+   ],
+   "courses": [
+    {
+     "title": "التحضير لشهادات معهد شهادات الموارد البشرية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "معهد شهادات الموارد البشرية",
+     "accred": "hrci",
+     "field": "hr",
+     "about": "برنامج تحضير لشهادات المحترف والمحترف المتقدم في الموارد البشرية الصادرة من معهد شهادات الموارد البشرية.",
+     "source": "https://egy-cham.org/en/training/hrci-certifications"
+    }
+   ]
+  },
+  {
+   "slug": "jobeex",
+   "name": "جوبيكس للاستشارات والتدريب",
+   "latin": "Jobeex",
+   "type": "شركة تدريب",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "القاهرة",
+   "address": "٨٦ شارع عباس العقاد، مدينة نصر، القاهرة",
+   "phones": [
+    "+201008777307"
+   ],
+   "emails": [
+    "info@jobeex.com"
+   ],
+   "site": "https://www.jobeex.info/",
+   "specialities": [
+    "موارد بشرية"
+   ],
+   "fields": [
+    "hr"
+   ],
+   "services": [
+    "دورات تحضير شهادات الموارد البشرية الأمريكية",
+    "تدريب أونلاين وحضوري"
+   ],
+   "about": "جهة تدريب في مدينة نصر بالقاهرة تقدّم دورات تحضير لشهادات الموارد البشرية الأمريكية بمستوياتها المختلفة، حضوريًا وأونلاين.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.jobeex.info/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "التحضير لشهادة أخصائي الموارد البشرية المبتدئ",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "معهد شهادات الموارد البشرية",
+     "accred": "hrci",
+     "field": "hr",
+     "about": "دورة تحضير لشهادة أخصائي الموارد البشرية للمبتدئين.",
+     "source": "https://www.jobeex.info/"
+    },
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "معهد شهادات الموارد البشرية",
+     "accred": "hrci",
+     "field": "hr",
+     "about": "دورة تحضير لشهادة محترف الموارد البشرية.",
+     "source": "https://www.jobeex.info/"
+    },
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية المتقدم",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "معهد شهادات الموارد البشرية",
+     "accred": "hrci",
+     "field": "hr",
+     "about": "دورة تحضير لشهادة محترف الموارد البشرية المتقدم.",
+     "source": "https://www.jobeex.info/"
+    },
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية المعتمد",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "جمعية إدارة الموارد البشرية",
+     "accred": "shrm",
+     "field": "hr",
+     "about": "دورة تحضير لشهادة المحترف المعتمد من جمعية إدارة الموارد البشرية.",
+     "source": "https://www.jobeex.info/"
+    }
+   ]
+  },
+  {
+   "slug": "oakwood",
+   "name": "أوكوود إنترناشونال",
+   "latin": "Oakwood International",
+   "type": "مركز تدريب معتمد",
+   "country": "المملكة المتحدة",
+   "cc": "gb",
+   "city": "براكنل",
+   "address": "ريفلكس، كين رود، براكنل، باركشير، إنجلترا",
+   "phones": [
+    "+448081891049",
+    "+971527357765"
+   ],
+   "emails": [
+    "info@oakwoodinternational.com"
+   ],
+   "site": "https://www.oakwoodinternational.com/",
+   "specialities": [
+    "موارد بشرية",
+    "تطوير إداري"
+   ],
+   "fields": [
+    "hr",
+    "corporate"
+   ],
+   "services": [
+    "مؤهلات الموارد البشرية البريطانية",
+    "مؤهلات الإدارة والقيادة",
+    "دورات أونلاين ومباشرة ومدمجة"
+   ],
+   "about": "مركز تدريب بريطاني معتمد لتقديم مؤهلات الموارد البشرية البريطانية منذ ٢٠٠٢، ويقدّم مؤهلات الإدارة والقيادة كذلك، وله مراكز دراسة في مصر والكويت حسب دليل المراكز الرسمي للجهة المانحة، مع دراسة أونلاين ومباشرة ومدمجة.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.oakwoodinternational.com/"
+    },
+    {
+     "label": "صفحة المركز في مصر",
+     "url": "https://findacentre.cipd.org/centres/oakwood-international-ltd-egypt"
+    }
+   ],
+   "courses": [
+    {
+     "title": "مؤهلات الموارد البشرية البريطانية (مستويات ٣ و٥ و٧)",
+     "duration": "",
+     "delivery": "أونلاين ومباشر ومدمج",
+     "price": "",
+     "currency": "",
+     "accreditation": "المعهد المعتمد للموارد البشرية والتطوير",
+     "accred": "cipd",
+     "field": "hr",
+     "about": "مؤهلات في الموارد البشرية بثلاثة مستويات، تُدرَّس أونلاين أو مباشر أو مدمج، والمركز معتمد من الجهة المانحة.",
+     "source": "https://www.oakwoodinternational.com/"
+    }
+   ]
+  },
+  {
+   "slug": "meirc",
+   "name": "ميرك للتدريب والاستشارات",
+   "latin": "Meirc",
+   "type": "شركة تدريب واستشارات",
+   "country": "الإمارات",
+   "cc": "ae",
+   "city": "دبي",
+   "address": "الطابق الأول، مبنى ١٣، بي سكوير، الخليج التجاري، دبي — ومكتب في أبوظبي والرياض",
+   "phones": [
+    "+97145567171",
+    "+97124910700"
+   ],
+   "emails": [
+    "dubai@meirc.com",
+    "abudhabi@meirc.com",
+    "riyadh@meirc.com"
+   ],
+   "site": "https://www.meirc.com/",
+   "specialities": [
+    "تطوير إداري",
+    "موارد بشرية",
+    "محاسبة ومالية"
+   ],
+   "fields": [
+    "corporate",
+    "hr",
+    "management"
+   ],
+   "services": [
+    "دورات تدريبية في الخليج",
+    "استشارات",
+    "برامج شهادات مهنية",
+    "تدريب في دبي وأبوظبي والرياض"
+   ],
+   "about": "شركة تدريب واستشارات في الخليج تعمل منذ ١٩٥٨، لها مكاتب في دبي وأبوظبي والرياض، وتقدّم دورات في الإدارة والموارد البشرية والمالية، وهي من الجهات المعتمدة عند جمعية إدارة الموارد البشرية الأمريكية في المنطقة.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.meirc.com/"
+    },
+    {
+     "label": "صفحة شركاء الجمعية في الشرق الأوسط",
+     "url": "https://www.shrm.org/mena/partners"
+    }
+   ],
+   "courses": [
+    {
+     "title": "برامج شهادات الموارد البشرية الأمريكية",
+     "duration": "",
+     "delivery": "حضوري في دبي وأبوظبي والرياض",
+     "price": "",
+     "currency": "",
+     "accreditation": "جمعية إدارة الموارد البشرية",
+     "accred": "shrm",
+     "field": "hr",
+     "about": "برامج معتمدة من جمعية إدارة الموارد البشرية الأمريكية تُقدَّم في مكاتب الشركة بالخليج.",
+     "source": "https://www.meirc.com/"
+    }
+   ]
+  },
+  {
+   "slug": "tharwah",
+   "name": "معهد ثروة العالي للتدريب",
+   "latin": "Tharwah",
+   "type": "معهد تدريب",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "الرياض",
+   "address": "الرياض، حي النرجس — وفرع في الدمام",
+   "phones": [
+    "+966920019590"
+   ],
+   "emails": [],
+   "site": "https://www.tharwah.edu.sa/",
+   "specialities": [
+    "موارد بشرية",
+    "تطوير إداري",
+    "محاسبة ومالية",
+    "إدارة مشاريع"
+   ],
+   "fields": [
+    "hr",
+    "corporate",
+    "management"
+   ],
+   "services": [
+    "دبلومات مهنية",
+    "دورات في الموارد البشرية والقيادة",
+    "دورات في التقنية والأمن السيبراني",
+    "تدريب مخصص للشركات"
+   ],
+   "about": "معهد تدريب في الرياض بحي النرجس وله فرع في الدمام، معتمد من المؤسسة العامة للتدريب التقني والمهني، ويقدّم دبلومات ودورات في الموارد البشرية والقيادة والإدارة والمالية والتقنية، ومن الجهات المعتمدة عند جمعية إدارة الموارد البشرية الأمريكية.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.tharwah.edu.sa/"
+    },
+    {
+     "label": "صفحة شركاء الجمعية",
+     "url": "https://www.shrm.org/mena/partners"
+    }
+   ],
+   "courses": [
+    {
+     "title": "برامج الموارد البشرية المعتمدة",
+     "duration": "",
+     "delivery": "حضوري وأونلاين ومدمج",
+     "price": "",
+     "currency": "",
+     "accreditation": "جمعية إدارة الموارد البشرية",
+     "accred": "shrm",
+     "field": "hr",
+     "about": "برامج موارد بشرية بشهادات دولية، وتقدّم حضوريًا وأونلاين ومدمج.",
+     "source": "https://www.tharwah.edu.sa/"
+    }
+   ]
+  },
+  {
+   "slug": "qu",
+   "name": "جامعة قطر",
+   "latin": "",
+   "type": "جامعة",
+   "country": "قطر",
+   "cc": "qa",
+   "city": "الدوحة",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://www.qu.edu.qa/en-us/Colleges/business/programs/graduates/mba/Pages/default.aspx",
+   "specialities": [
+    "MBA ودراسات عليا"
+   ],
+   "fields": [
+    "mba"
+   ],
+   "services": [
+    "ماجستير إدارة أعمال",
+    "برامج دراسات عليا في إدارة الأعمال"
+   ],
+   "about": "كلية إدارة الأعمال والاقتصاد بجامعة قطر. برنامج الماجستير فيها معتمد من الجمعية الدولية لتطوير كليات إدارة الأعمال، ومدته سنتان باللغة الإنجليزية في الدوحة، بدوام كامل مع جدول يناسب الموظفين.",
+   "sources": [
+    {
+     "label": "صفحة البرنامج",
+     "url": "https://www.qu.edu.qa/en-us/Colleges/business/programs/graduates/mba/Pages/default.aspx"
+    }
+   ],
+   "courses": [
+    {
+     "title": "ماجستير إدارة أعمال",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "معتمد من الجمعية الدولية لتطوير كليات إدارة الأعمال",
+     "field": "mba",
+     "about": "مدة البرنامج سنتان، الدراسة باللغة الإنجليزية في الدوحة، دوام كامل بجدول يناسب العاملين، والبرنامج معتمد من الجمعية الدولية لتطوير كليات إدارة الأعمال.",
+     "source": "https://www.qu.edu.qa/en-us/Colleges/business/programs/graduates/mba/Pages/default.aspx"
+    }
+   ]
+  },
+  {
+   "slug": "uaeu",
+   "name": "جامعة الإمارات العربية المتحدة",
+   "latin": "",
+   "type": "جامعة",
+   "country": "الإمارات",
+   "cc": "ae",
+   "city": "العين وأبوظبي",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://uaeu.ac.ae/en/cbe/mba/overview.shtml",
+   "specialities": [
+    "MBA ودراسات عليا"
+   ],
+   "fields": [
+    "mba"
+   ],
+   "services": [
+    "ماجستير إدارة أعمال",
+    "برامج دراسات عليا في إدارة الأعمال"
+   ],
+   "about": "كلية إدارة الأعمال والاقتصاد بجامعة الإمارات. البرنامج يُقدَّم في أبوظبي والعين، وكلية إدارة الأعمال كانت أول كلية في الإمارات تحصل على الاعتماد الكامل من الجمعية الدولية لتطوير كليات إدارة الأعمال.",
+   "sources": [
+    {
+     "label": "صفحة البرنامج",
+     "url": "https://uaeu.ac.ae/en/cbe/mba/overview.shtml"
+    }
+   ],
+   "courses": [
+    {
+     "title": "ماجستير إدارة أعمال",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "معتمد من الجمعية الدولية لتطوير كليات إدارة الأعمال",
+     "field": "mba",
+     "about": "يُقدَّم في أبوظبي والعين، والبرنامج وكل برامج الكلية معتمدة من الجمعية الدولية لتطوير كليات إدارة الأعمال.",
+     "source": "https://uaeu.ac.ae/en/cbe/mba/overview.shtml"
+    }
+   ]
+  },
+  {
+   "slug": "ku",
+   "name": "جامعة الكويت",
+   "latin": "",
+   "type": "جامعة",
+   "country": "الكويت",
+   "cc": "kw",
+   "city": "",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://cbaweb.ku.edu.kw/academic-parent/programs/graduate-programs/mba/",
+   "specialities": [
+    "MBA ودراسات عليا"
+   ],
+   "fields": [
+    "mba"
+   ],
+   "services": [
+    "ماجستير إدارة أعمال",
+    "برامج دراسات عليا في إدارة الأعمال"
+   ],
+   "about": "كلية العلوم الإدارية بجامعة الكويت. البرنامج يقبل حملة البكالوريوس في التخصصات الإدارية وغير الإدارية، ويُقدَّم بدوام كامل وجزئي.",
+   "sources": [
+    {
+     "label": "صفحة البرنامج",
+     "url": "https://cbaweb.ku.edu.kw/academic-parent/programs/graduate-programs/mba/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "ماجستير إدارة أعمال",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "mba",
+     "about": "برنامج ماجستير إدارة أعمال يقبل خريجي التخصصات الإدارية وغير الإدارية، بدوام كامل أو جزئي.",
+     "source": "https://cbaweb.ku.edu.kw/academic-parent/programs/graduate-programs/mba/"
+    }
+   ]
+  },
+  {
+   "slug": "ksu",
+   "name": "جامعة الملك سعود",
+   "latin": "",
+   "type": "جامعة",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://cba.ksu.edu.sa/en/Overveiw/MBA",
+   "specialities": [
+    "MBA ودراسات عليا"
+   ],
+   "fields": [
+    "mba"
+   ],
+   "services": [
+    "ماجستير إدارة أعمال",
+    "برامج دراسات عليا في إدارة الأعمال"
+   ],
+   "about": "كلية إدارة الأعمال بجامعة الملك سعود. البرنامج أُطلق مع نمو الطلب على كوادر إدارية عالية التأهيل في السوق السعودي.",
+   "sources": [
+    {
+     "label": "صفحة البرنامج",
+     "url": "https://cba.ksu.edu.sa/en/Overveiw/MBA"
+    }
+   ],
+   "courses": [
+    {
+     "title": "ماجستير إدارة أعمال",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "mba",
+     "about": "برنامج ماجستير إدارة أعمال بكلية إدارة الأعمال بجامعة الملك سعود.",
+     "source": "https://cba.ksu.edu.sa/en/Overveiw/MBA"
+    }
+   ]
+  },
+  {
+   "slug": "aus",
+   "name": "الجامعة الأمريكية بالشارقة",
+   "latin": "",
+   "type": "جامعة",
+   "country": "الإمارات",
+   "cc": "ae",
+   "city": "الشارقة",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://www.aus.edu/sba/department-of-management-strategy-and-entrepreneurship/master-of-business-administration",
+   "specialities": [
+    "MBA ودراسات عليا"
+   ],
+   "fields": [
+    "mba"
+   ],
+   "services": [
+    "ماجستير إدارة أعمال",
+    "برامج دراسات عليا في إدارة الأعمال"
+   ],
+   "about": "كلية إدارة الأعمال بالجامعة الأمريكية بالشارقة، وبرنامج الماجستير فيها مصمّم لتأهيل الخريجين لمهارات السوق العالمي.",
+   "sources": [
+    {
+     "label": "صفحة البرنامج",
+     "url": "https://www.aus.edu/sba/department-of-management-strategy-and-entrepreneurship/master-of-business-administration"
+    }
+   ],
+   "courses": [
+    {
+     "title": "ماجستير إدارة أعمال",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "mba",
+     "about": "برنامج ماجستير إدارة أعمال بكلية إدارة الأعمال بالجامعة الأمريكية بالشارقة.",
+     "source": "https://www.aus.edu/sba/department-of-management-strategy-and-entrepreneurship/master-of-business-administration"
+    }
+   ]
   }
  ]
 }

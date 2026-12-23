@@ -312,8 +312,8 @@ function companyPage(c){
 
   return page({
     file:`training/companies/${c.slug}/index.html`,
-    title:`${c.name} — ${c.city}، ${c.country} | دليل التدريب`,
-    desc:`${c.name}: ${c.type} في ${c.city}، ${c.country}. ${(c.services||[]).slice(0,2).join('، ')}. العنوان وطرق التواصل من الموقع الرسمي.`,
+    title:`${c.name} — ${[c.city,c.country].filter(Boolean).join('، ')} | دليل التدريب`,
+    desc:`${c.name}: ${c.type} في ${[c.city,c.country].filter(Boolean).join('، ')}. ${(c.services||[]).slice(0,2).join('، ')}. العنوان وطرق التواصل من الموقع الرسمي.`,
     canonical: `${BASE}/training/companies/${c.slug}/`,
     body:`<div class="wrap">
       <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / <a href="/wazeefa/training/companies/">شركات التدريب والاستشارات</a> / ${esc(ar(c.name))}</p>

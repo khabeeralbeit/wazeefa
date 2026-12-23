@@ -1,0 +1,1922 @@
+{
+ "updated": "2026-12-23",
+ "companies": [
+  {
+   "slug": "hr-passport",
+   "name": "إتش آر باسبورت",
+   "latin": "HR Passport",
+   "type": "شركة تدريب واستشارات موارد بشرية",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "القاهرة",
+   "address": "٣٩ شارع كابول، متفرع من مكرم عبيد، مدينة نصر، القاهرة",
+   "phones": [
+    "01555089963"
+   ],
+   "emails": [
+    "info@hrpassport.net"
+   ],
+   "site": "https://hrpassport.net/",
+   "specialities": [
+    "موارد بشرية",
+    "تدريب موظفي الشركات"
+   ],
+   "services": [
+    "استشارات موارد بشرية: هياكل وأوصاف وظيفية، إدارة أداء ومؤشرات، هياكل أجور وحوافز، مراجعة وامتثال",
+    "تشغيل الموارد البشرية نيابة عن الشركة: توظيف وإسناد خارجي، رواتب وتأمينات، تأمين طبي وتصاريح، زي ومواصلات",
+    "تدريب: دبلومة الموارد البشرية، شهادات متقدمة، ورش عمل، وتدريب مصمم للشركات"
+   ],
+   "about": "شركة موارد بشرية بدأت في ٢٠١٦ ومقرها مدينة نصر بالقاهرة. تعمل في ثلاث خدمات تحت سقف واحد: الاستشارات، وتشغيل الموارد البشرية نيابة عن الشركات، والتدريب. تذكر في موقعها أن لديها أكثر من ٤٠ شركة شريكة، وأن المتدرب يتدرّب في الدبلومة على أنظمة تعلّم وموارد بشرية وتوظيف فعلية.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://hrpassport.net/"
+    },
+    {
+     "label": "صفحة التدريب",
+     "url": "https://hrpassport.net/training/"
+    },
+    {
+     "label": "صفحة التواصل",
+     "url": "https://hrpassport.net/contact"
+    }
+   ],
+   "courses": [
+    {
+     "title": "دبلومة الموارد البشرية",
+     "duration": "سبعة أجزاء أساسية وإضافات، مع مشروع تخرج",
+     "delivery": "حضوري في مدينة نصر أو أونلاين مباشر أو مسجل على منصة التعلم",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة قابلة للتحقق",
+     "about": "سبعة أجزاء أساسية وإضافات تغطي عمل الموارد البشرية من شؤون العاملين والرواتب إلى التطوير التنظيمي، وتُدرَّس بأربعة أنظمة دراسة.",
+     "source": "https://hrpassport.net/training/"
+    },
+    {
+     "title": "التطوير التنظيمي المتقدم",
+     "duration": "",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة متقدمة",
+     "about": "شهادة متقدمة لمن يعمل في الموارد البشرية ويريد التخصص في التطوير التنظيمي.",
+     "source": "https://hrpassport.net/training/"
+    },
+    {
+     "title": "الأجور والمزايا المتقدمة",
+     "duration": "",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة متقدمة",
+     "about": "شهادة متقدمة في أنظمة الأجور والمزايا لمن يعمل في الموارد البشرية.",
+     "source": "https://hrpassport.net/training/"
+    },
+    {
+     "title": "استقطاب الكفاءات",
+     "duration": "",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة متقدمة",
+     "about": "شهادة متقدمة في استقطاب الكفاءات ضمن مسار الشهادات المتقدمة في الموارد البشرية.",
+     "source": "https://hrpassport.net/training/"
+    },
+    {
+     "title": "ورشة الرواتب",
+     "duration": "ورشة قصيرة",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "ورشة قصيرة ومركزة على مهارة واحدة في حساب وإدارة الرواتب.",
+     "source": "https://hrpassport.net/training/"
+    },
+    {
+     "title": "ورشة شؤون العاملين",
+     "duration": "ورشة قصيرة",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "ورشة قصيرة في أعمال شؤون العاملين والملفات والتأمينات.",
+     "source": "https://hrpassport.net/training/"
+    },
+    {
+     "title": "المدير لأول مرة",
+     "duration": "ورشة قصيرة",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "ورشة لمن انتقل حديثًا إلى الإدارة، ضمن ورش العمل القصيرة في الأكاديمية.",
+     "source": "https://hrpassport.net/training/"
+    },
+    {
+     "title": "تدريب المدربين",
+     "duration": "ورشة قصيرة",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "ورشة إعداد المدربين ضمن ورش العمل القصيرة في الأكاديمية.",
+     "source": "https://hrpassport.net/training/"
+    }
+   ]
+  },
+  {
+   "slug": "fox-business",
+   "name": "فوكس لحلول الأعمال",
+   "latin": "Fox",
+   "type": "شركة تدريب مؤسسي واستشارات موارد بشرية",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "الجيزة",
+   "address": "الدقي، شارع إيران، الدور الخامس (أعلى مكتب جريدة الشروق)، الجيزة",
+   "phones": [
+    "02-3761-8482",
+    "0121-111-8700"
+   ],
+   "emails": [
+    "training@foxcourses.com"
+   ],
+   "site": "https://www.foxcourses.com/",
+   "specialities": [
+    "تدريب موظفي الشركات",
+    "موارد بشرية",
+    "تطوير إداري"
+   ],
+   "services": [
+    "تدريب مؤسسي مصمم داخل الشركات",
+    "استشارات موارد بشرية",
+    "دورات أونلاين للأفراد"
+   ],
+   "about": "شركة تدريب مؤسسي واستشارات موارد بشرية في مصر. تذكر في موقعها أن لديها أكثر من ٣٠ مؤسسة عميلة في قطاعات التجزئة والتصنيع والرعاية الصحية واللوجستيات والخدمات، وأن خبرتها تتجاوز ٢٠ عامًا، وأنها تعمل على التدريب المؤسسي واستشارات الموارد البشرية وتأهيل المحترفين.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.foxcourses.com/"
+    },
+    {
+     "label": "صفحة الدورات",
+     "url": "https://foxcourses.com/classes"
+    }
+   ],
+   "courses": [
+    {
+     "title": "نمذجة الجدارات",
+     "duration": "ساعتان و١١ دقيقة",
+     "delivery": "أونلاين",
+     "price": "50",
+     "currency": "دولار",
+     "accreditation": "",
+     "about": "دورة أونلاين في بناء نماذج الجدارات، من إعداد وتقديم دينا غزالي.",
+     "source": "https://foxcourses.com/classes"
+    },
+    {
+     "title": "نظام إدارة الأداء",
+     "duration": "ساعتان و٥٣ دقيقة",
+     "delivery": "أونلاين",
+     "price": "50",
+     "currency": "دولار",
+     "accreditation": "",
+     "about": "دورة أونلاين في تصميم وتشغيل نظام إدارة الأداء، تقديم دينا غزالي.",
+     "source": "https://foxcourses.com/classes"
+    },
+    {
+     "title": "إدارة الموارد البشرية",
+     "duration": "ساعتان و٨ دقائق",
+     "delivery": "أونلاين",
+     "price": "40",
+     "currency": "دولار",
+     "accreditation": "",
+     "about": "دورة أونلاين في أساسيات إدارة الموارد البشرية، تقديم محمد صبري.",
+     "source": "https://foxcourses.com/classes"
+    },
+    {
+     "title": "التخطيط التسويقي بمنهجية سوستاك",
+     "duration": "ساعة و٤٦ دقيقة",
+     "delivery": "أونلاين",
+     "price": "30",
+     "currency": "دولار",
+     "accreditation": "",
+     "about": "دورة أونلاين في بناء خطة تسويقية بمنهجية سوستاك، تقديم أحمد حسن.",
+     "source": "https://foxcourses.com/classes"
+    },
+    {
+     "title": "تطوير الأعمال",
+     "duration": "٥ ساعات و٥٢ دقيقة",
+     "delivery": "أونلاين",
+     "price": "50",
+     "currency": "دولار",
+     "accreditation": "",
+     "about": "دورة أونلاين في تطوير الأعمال، من دورات الشركة المنشورة على منصتها.",
+     "source": "https://foxcourses.com/classes"
+    },
+    {
+     "title": "إعداد المدربين المحترفين",
+     "duration": "ساعة و٤٠ دقيقة",
+     "delivery": "أونلاين",
+     "price": "50",
+     "currency": "دولار",
+     "accreditation": "",
+     "about": "دورة أونلاين في إعداد المدربين المحترفين.",
+     "source": "https://foxcourses.com/classes"
+    },
+    {
+     "title": "المدير المحترف المعتمد",
+     "duration": "٧ ساعات و١٧ دقيقة",
+     "delivery": "أونلاين",
+     "price": "50",
+     "currency": "دولار",
+     "accreditation": "",
+     "about": "دورة أونلاين للمدير المحترف المعتمد.",
+     "source": "https://foxcourses.com/classes"
+    }
+   ]
+  },
+  {
+   "slug": "talento",
+   "name": "أكاديمية تالينتو",
+   "latin": "Talento HR",
+   "type": "أكاديمية تدريب",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "القاهرة",
+   "address": "٥ شارع أبو الفدا، الزمالك، القاهرة",
+   "phones": [
+    "+201101155560"
+   ],
+   "emails": [
+    "info@talentohr.net"
+   ],
+   "site": "https://talentohr.net/ar-academy/",
+   "specialities": [
+    "موارد بشرية",
+    "تطوير إداري"
+   ],
+   "services": [
+    "برامج تدريب مخصصة",
+    "ورش عمل",
+    "تحليل الاحتياجات التدريبية",
+    "تطوير القيادات"
+   ],
+   "about": "أكاديمية متخصصة في تدريب الموارد البشرية وتطوير القيادات، مقرها الزمالك بالقاهرة. تقدّم برامج مخصصة وورش عمل وتحليل احتياجات تدريبية وتطوير قيادات، وتقول إن هدفها ربط المعرفة بالتطبيق العملي.",
+   "sources": [
+    {
+     "label": "صفحة الأكاديمية",
+     "url": "https://talentohr.net/ar-academy/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "أساسيات الموارد البشرية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "دورة تعرّفها الأكاديمية بأنها أساس متين في إدارة الموارد البشرية، وهي الدورة المميزة على صفحتها.",
+     "source": "https://talentohr.net/ar-academy/"
+    }
+   ]
+  },
+  {
+   "slug": "twal",
+   "name": "أكاديمية توال للتدريب",
+   "latin": "Twal",
+   "type": "أكاديمية تدريب أونلاين",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "بيشة",
+   "address": "بيشة، طريق الأمير سلطان، مركز أعمال إبراد، الدور الثاني",
+   "phones": [
+    "966505382017"
+   ],
+   "phones_note": "واتساب",
+   "emails": [
+    "info@twal.sa"
+   ],
+   "site": "https://twal.sa/",
+   "specialities": [
+    "إدارة مشاريع",
+    "موارد بشرية",
+    "تحليل بيانات",
+    "تطوير إداري"
+   ],
+   "services": [
+    "دورات مباشرة بالبث",
+    "دورات مسجلة تبدأ في أي وقت",
+    "باقات تجمع أكثر من دورة",
+    "تقسيط بدون فوائد"
+   ],
+   "about": "أكاديمية سعودية مقرها بيشة، تقدّم دورات مباشرة ومسجلة في إدارة المشاريع وتحليل البيانات والموارد البشرية والذكاء الاصطناعي، مع باقات تجمع عدة دورات وتقسيط بدون فوائد، وتعلن أسعار الدورات على الموقع.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://twal.sa/"
+    },
+    {
+     "label": "صفحة التواصل",
+     "url": "https://twal.sa/contact"
+    }
+   ],
+   "courses": [
+    {
+     "title": "بكج تحليل البيانات وقياس الأداء",
+     "about": "باقة تجمع إكسل وباور بي آي ومؤشرات الأداء، ومعها هدية دورة ذكاء اصطناعي.",
+     "price": "749",
+     "currency": "ريال",
+     "old_price": "1,047",
+     "duration": "",
+     "delivery": "أونلاين",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "بكج محلل البيانات",
+     "about": "باقة محلل بيانات تعتمد على باور بي آي وإكسل.",
+     "price": "599",
+     "currency": "ريال",
+     "old_price": "698",
+     "duration": "",
+     "delivery": "أونلاين",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "البكج الإداري",
+     "about": "أربع دورات إدارية معتمدة بإجمالي ١٠٥ ساعة تدريبية.",
+     "price": "399",
+     "currency": "ريال",
+     "old_price": "1,096",
+     "duration": "",
+     "delivery": "أونلاين",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "بكج الإدارة وتحليل الأداء",
+     "about": "باقة تجمع إدارة المشاريع وباور بي آي ومؤشرات الأداء، بدورات مباشرة.",
+     "price": "749",
+     "currency": "ريال",
+     "old_price": "1,047",
+     "duration": "",
+     "delivery": "أونلاين",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "بكج الموارد البشرية",
+     "about": "باقة دورات موارد بشرية معتمدة.",
+     "price": "945",
+     "currency": "ريال",
+     "old_price": "1,398",
+     "duration": "",
+     "delivery": "أونلاين",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "بكج إدارة المشاريع الاحترافية والمخاطر",
+     "about": "باقة تجمع دورتي إدارة المشاريع الاحترافية وإدارة المخاطر، أونلاين.",
+     "price": "545",
+     "currency": "ريال",
+     "old_price": "799",
+     "duration": "",
+     "delivery": "أونلاين",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "بكج إدارة المشاريع والسلامة والصحة المهنية",
+     "about": "باقة تجمع إدارة المشاريع الاحترافية مع السلامة والصحة المهنية.",
+     "price": "545",
+     "currency": "ريال",
+     "old_price": "698",
+     "duration": "",
+     "delivery": "أونلاين",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "البكج المهني",
+     "about": "أربع دورات في تحليل البيانات وإدارة المشاريع والموارد البشرية.",
+     "price": "649",
+     "currency": "ريال",
+     "old_price": "996",
+     "duration": "",
+     "delivery": "أونلاين",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة أخصائي معتمد في الموارد البشرية مشارك",
+     "about": "دورة تحضيرية لشهادة أخصائي الموارد البشرية المعتمد للمبتدئين، ببث مباشر.",
+     "price": "",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة إدارة المشاريع الاحترافية",
+     "about": "دورة تحضيرية لشهادة إدارة المشاريع الاحترافية، ببث مباشر.",
+     "price": "549",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة تحليل البيانات",
+     "about": "دورة تحليل بيانات عملية، ببث مباشر.",
+     "price": "",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة الذكاء الاصطناعي في بيئة العمل",
+     "about": "دورة في استخدام الذكاء الاصطناعي في العمل اليومي، ببث مباشر.",
+     "price": "349",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة محترف معتمد من جمعية إدارة الموارد البشرية",
+     "about": "دورة تحضيرية لشهادة محترف الموارد البشرية المعتمد، ببث مباشر.",
+     "price": "699",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة تحليل البيانات باستخدام إكسل",
+     "about": "دورة تحليل بيانات بإكسل، ببث مباشر.",
+     "price": "349",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة إدارة مؤشرات الأداء",
+     "about": "دورة في بناء وإدارة مؤشرات الأداء الرئيسية، ببث مباشر.",
+     "price": "349",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة أخصائي الحوكمة وإدارة المخاطر والالتزام",
+     "about": "دورة تحضيرية لشهادة أخصائي الحوكمة وإدارة المخاطر والالتزام، ببث مباشر.",
+     "price": "549",
+     "currency": "ريال",
+     "old_price": "1,750",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة السلامة والصحة المهنية",
+     "about": "دورة في السلامة والصحة المهنية، ببث مباشر.",
+     "price": "349",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مباشر",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة إدارة المشاريع الاحترافية (مسجلة)",
+     "about": "نسخة مسجلة من دورة إدارة المشاريع الاحترافية.",
+     "price": "249",
+     "currency": "ريال",
+     "old_price": "349",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة مهارات استخدام الحاسب الآلي",
+     "about": "دورة مسجلة في مهارات الحاسب الآلي.",
+     "price": "399",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة إدارة مؤشرات الأداء الرئيسية (مسجلة)",
+     "about": "نسخة مسجلة من دورة مؤشرات الأداء.",
+     "price": "249",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة محترف إدارة المخاطر المعتمد (مسجلة)",
+     "about": "نسخة مسجلة من دورة إدارة المخاطر المعتمدة.",
+     "price": "249",
+     "currency": "ريال",
+     "old_price": "349",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة أخصائي الموارد البشرية المعتمد للمبتدئين (مسجلة)",
+     "about": "نسخة مسجلة من دورة أخصائي الموارد البشرية للمبتدئين.",
+     "price": "399",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة الذكاء الاصطناعي في بيئة العمل (مسجلة)",
+     "about": "نسخة مسجلة من دورة الذكاء الاصطناعي في العمل.",
+     "price": "249",
+     "currency": "ريال",
+     "old_price": "525",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة تحليل البيانات بإكسل (مسجلة)",
+     "about": "نسخة مسجلة من دورة تحليل البيانات بإكسل.",
+     "price": "249",
+     "currency": "ريال",
+     "old_price": "349",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة السلامة والصحة المهنية (مسجلة)",
+     "about": "نسخة مسجلة من دورة السلامة والصحة المهنية.",
+     "price": "249",
+     "currency": "ريال",
+     "old_price": "349",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة الحاسب الآلي في الأعمال الإدارية (مسجلة)",
+     "about": "دورة مسجلة في استخدام الحاسب في الأعمال الإدارية.",
+     "price": "249",
+     "currency": "ريال",
+     "old_price": "349",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة السكرتارية التنفيذية والإدارة المكتبية (مسجلة)",
+     "about": "دورة مسجلة في السكرتارية التنفيذية وإدارة المكاتب.",
+     "price": "249",
+     "currency": "ريال",
+     "old_price": "349",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    },
+    {
+     "title": "دورة الحوكمة وإدارة المخاطر والامتثال (مسجلة)",
+     "about": "نسخة مسجلة من دورة الحوكمة وإدارة المخاطر والامتثال.",
+     "price": "399",
+     "currency": "ريال",
+     "old_price": "",
+     "duration": "",
+     "delivery": "أونلاين مسجل",
+     "accreditation": "",
+     "source": "https://twal.sa/"
+    }
+   ]
+  },
+  {
+   "slug": "alfac",
+   "name": "أكاديمية الفيصل العالمية",
+   "latin": "Alfaisal Academy",
+   "type": "أكاديمية تدريب",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "الرياض",
+   "address": "",
+   "phones": [
+    "920000840"
+   ],
+   "emails": [],
+   "site": "https://www.alfac.edu.sa/",
+   "specialities": [
+    "لغات",
+    "حاسب وتقنية",
+    "تطوير إداري",
+    "دبلومات"
+   ],
+   "services": [
+    "دورات لغة إنجليزية حضورية في الرياض وعن بعد",
+    "تحضير للاختبارات الدولية: آيلتس وستيب وتوفل",
+    "دبلومات معتمدة في الإدارة والحاسب واللغة",
+    "تدريب مؤسسي في مقر الجهة"
+   ],
+   "about": "أكاديمية في الرياض تعمل منذ ٢٥ عامًا في تدريب اللغة الإنجليزية والحاسب والإدارة، وتقدّم دبلومات وشهادات احترافية ودورات حضورية في الرياض وعن بعد وفي مقر الجهات، مع تقسيط على دفعات شهرية.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.alfac.edu.sa/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "دورة اللغة الإنجليزية شبه المكثفة الحضورية في الرياض",
+     "about": "",
+     "duration": "",
+     "delivery": "حضوري في الرياض",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة اللغة الإنجليزية المكثفة الصباحية في الرياض",
+     "about": "",
+     "duration": "",
+     "delivery": "حضوري في الرياض",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة اللغة الإنجليزية أونلاين شبه مكثفة",
+     "about": "",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة اللغة الإنجليزية للأطفال في الرياض",
+     "about": "",
+     "duration": "",
+     "delivery": "حضوري في الرياض",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة التحضير لاختبار الآيلتس في الرياض",
+     "about": "",
+     "duration": "",
+     "delivery": "حضوري في الرياض",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة التحضير لاختبار الآيلتس عن بعد",
+     "about": "",
+     "duration": "",
+     "delivery": "عن بعد",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة الإعداد لاختبار كفايات اللغة الإنجليزية (ستيب)",
+     "about": "",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة الإعداد لاختبار التوفل في الرياض",
+     "about": "",
+     "duration": "",
+     "delivery": "حضوري في الرياض",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة الذكاء الاصطناعي التوليدي للتحضير لشهادة خبير معتمد",
+     "about": "",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دبلوم إدارة الموارد البشرية عن بعد",
+     "about": "",
+     "duration": "",
+     "delivery": "عن بعد",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دبلوم اللغة الإنجليزية شبه المكثف في الرياض",
+     "about": "",
+     "duration": "",
+     "delivery": "حضوري في الرياض",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دبلوم اللغة الإنجليزية المكثف في الرياض",
+     "about": "",
+     "duration": "",
+     "delivery": "حضوري في الرياض",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دبلوم الأمن السيبراني المعتمد من التدريب التقني والمهني",
+     "about": "",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دبلوم المحاسبة",
+     "about": "",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دبلوم التسويق",
+     "about": "",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "دورة تأسيسية في الصوتيات والقراءة للأطفال عن بعد",
+     "about": "",
+     "duration": "",
+     "delivery": "عن بعد",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    },
+    {
+     "title": "برنامج اللغة الإنجليزية المرن",
+     "about": "",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "source": "https://www.alfac.edu.sa/"
+    }
+   ]
+  },
+  {
+   "slug": "sai",
+   "name": "المعهد العلمي الإداري العالي",
+   "latin": "SAI",
+   "type": "معهد تدريب",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "جدة",
+   "address": "جدة",
+   "phones": [
+    "+966555616334"
+   ],
+   "emails": [],
+   "site": "https://sai.com.sa/",
+   "specialities": [
+    "تطوير إداري",
+    "محاسبة ومالية",
+    "حاسب وتقنية",
+    "سلامة وصحة مهنية",
+    "قانون",
+    "لغات"
+   ],
+   "services": [
+    "٥٨ برنامجًا تدريبيًا في ١٣ مجالًا",
+    "شهادات معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+    "حلول تدريب للمنشآت"
+   ],
+   "about": "معهد تدريبي في جدة يقدّم ٥٨ برنامجًا في ١٣ مجالًا، من الحاسب والإدارة والمالية إلى السلامة واللغة والمهن، وكثير منها بشهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني، وله حلول تدريب للمنشآت.",
+   "sources": [
+    {
+     "label": "صفحة الدورات",
+     "url": "https://sai.com.sa/training-courses/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "إدخال البيانات ومعالجة النصوص",
+     "duration": "6 أشهر 240 ساعة",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+     "about": "أساسيات الحاسب ونظام التشغيل، الطباعة العربية والإنجليزية ورفع السرعة والدقة، تنسيق المستندات ومعالجة النصوص.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "استخدام الحاسب في الأعمال المكتبية",
+     "duration": "3 أشهر 120 ساعة",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+     "about": "بيئة العمل الرقمية وإدارة الملفات، إعداد المستندات والنماذج، الجداول الإلكترونية والحسابات الأساسية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مدخل بيانات",
+     "duration": "30 يومًا 59 ساعة",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+     "about": "مبادئ إدخال البيانات، مهارات لوحة المفاتيح، الدقة والتحقق من البيانات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مقدمة في تطبيقات الحاسب",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مكونات الحاسب وأنظمة التشغيل، إدارة الملفات والتخزين، معالجة النصوص.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "صيانة الحاسب الآلي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مكونات الحاسب ووظائفها، تشخيص الأعطال الشائعة، تركيب المكونات والملحقات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "المحاسبة الإلكترونية باستخدام Excel",
+     "duration": "5 أيام 30 ساعة",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+     "about": "تنظيم البيانات المحاسبية في Excel، الدوال والصيغ المالية الأساسية، إعداد القيود والجداول المساندة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "تطبيقات الحاسب الآلي ومهارات إدخال البيانات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "أساسيات التطبيقات المكتبية، الطباعة وإدخال البيانات، تنسيق المستندات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مهارات الحاسب الآلي وأمن المعلومات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "المهارات الرقمية الأساسية، إدارة الحسابات وكلمات المرور، التصيد والهندسة الاجتماعية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "تحليل البيانات باستخدام Power BI",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "استيراد البيانات وتنظيفها، نمذجة البيانات والعلاقات، مبادئ DAX والمقاييس.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "تخطيط وجدولة المشاريع باستخدام Primavera P6",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "إنشاء هيكل المشروع WBS، تعريف الأنشطة والعلاقات، تقدير المدد والموارد.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "إدارة الموارد البشرية الاستراتيجية وتحقيق الأهداف التنظيمية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مواءمة استراتيجية الموارد البشرية مع أهداف المنشأة، تخطيط القوى العاملة وتحليل الفجوات، الاستقطاب والاختيار المبني على الكفاءات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مهارات في القيادة الرقمية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "دور القائد في التحول الرقمي، بناء ثقافة الابتكار والتجريب، قيادة الفرق الهجينة والافتراضية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "إدارة المشاريع الاحترافية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "دورة حياة المشروع وتحديد النطاق، التخطيط الزمني وإدارة الموارد، إدارة التكلفة والجودة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "التخطيط الاستراتيجي ومؤشرات قياس الأداء",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تحليل البيئة الداخلية والخارجية، صياغة الرؤية والرسالة والأهداف، تحويل الاستراتيجية إلى مبادرات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "قيادة المنشأة بالأهداف وتحفيز العاملين",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تحويل الأولويات إلى أهداف قابلة للقياس، توزيع المسؤوليات والتوقعات، المتابعة والتغذية الراجعة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "إدارة الخدمات اللوجستية وسلاسل الإمداد والتوزيع",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تصميم سلسلة الإمداد وتدفق المواد، تخطيط الطلب والمخزون، المشتريات وإدارة الموردين.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "تخطيط المشتريات الاستراتيجي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تحليل الإنفاق والاحتياج، تجزئة المشتريات وتحديد الأولويات، دراسة السوق والموردين.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مهارات إدارة الجودة الشاملة TQM",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مبادئ الجودة والتركيز على العميل، خرائط العمليات وتحديد الهدر، أدوات تحليل المشكلات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "إعداد المدير التنفيذي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "الدور الاستراتيجي للمدير التنفيذي، الحوكمة وصناعة القرار، قراءة الأداء المالي والتشغيلي.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "السكرتارية التنفيذية وإدارة المكاتب",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تنظيم وقت المدير والمواعيد، المراسلات والاجتماعات ومحاضرها، الأرشفة وإتيكيت الاستقبال.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "إعداد دراسات الجدوى الاقتصادية للمشاريع المتوسطة والصغيرة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "صياغة فكرة المشروع ونموذج العمل، دراسة السوق والعملاء والمنافسين، الدراسة الفنية والتشغيلية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "تدريب المدربين TOT",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تحليل الاحتياج التدريبي، صياغة الأهداف التعليمية، تصميم الحقيبة والخطة التدريبية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مهارات التسويق الإلكتروني",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تحديد الجمهور والقيمة المقترحة، اختيار القنوات الرقمية، تخطيط المحتوى والحملات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "منهجية كايزن اليابانية للتحسين المستمر",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "فلسفة كايزن والتحسين التدريجي، رصد الهدر وفرص التحسين، دورة التحسين PDCA.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "فن الإلقاء",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "بناء الرسالة وهيكلة العرض، الحضور ولغة الجسد، الصوت والإيقاع والوضوح.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مهارات التفاوض",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "التحضير وتحديد المصالح، البدائل وحدود الاتفاق، الأسئلة والاستماع الفعال.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "الذكاء الاجتماعي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "فهم السياق والإشارات الاجتماعية، الوعي بالذات والانطباع المهني، الإنصات والتعاطف.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مهارات السياحة والخدمات الفندقية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "منظومة السياحة والضيافة وتجربة الضيف، معايير الاستقبال والحجز، التواصل المهني والاختلاف الثقافي.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مبادئ السلامة والصحة المهنية طبقًا لمعايير OSHA",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مبادئ أنظمة إدارة السلامة، التعرف على المخاطر وتقييمها، معدات الوقاية الشخصية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مراقب السلامة وتطبيق اللوائح المعتمدة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مهام ومسؤوليات مراقب السلامة، جولات التفتيش وقوائم التحقق، رصد المخالفات وتوثيقها.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "إدارة الحشود وخطط الإخلاء",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تحليل كثافة الحشود وتدفق الحركة، مخاطر نقاط الاختناق، الأدوار وسلسلة القيادة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "إدارة المخاطر التشغيلية وإجراءات الطوارئ في الموانئ",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "سياق العمليات والمخاطر في الموانئ، تحديد المخاطر وتقييمها، ضوابط التشغيل الآمن.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "إدارة المخاطر البيئية وتقييم الأثر البيئي EIA",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تحديد الجوانب والتأثيرات البيئية، مبادئ تقييم الأثر البيئي، جمع البيانات وخط الأساس.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "تطوير إدارة الحوادث بالمنشآت",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تصنيف الحوادث ومستويات الاستجابة، هيكل إدارة الحادث والأدوار، الاتصال والتصعيد.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "نظام العمل السعودي ولوائحه التنفيذية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "نطاق نظام العمل والمصطلحات الأساسية، عقد العمل وحقوق والتزامات الأطراف، ساعات العمل والإجازات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "القانون التجاري السعودي وتطبيقاته",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "الإطار العام للأنظمة التجارية، المنشآت والشركات والصفة التجارية، العقود والالتزامات التجارية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "فن صياغة المذكرات واللوائح القانونية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "تحليل الوقائع وتحديد المسألة، البحث النظامي وتوثيق المرجع، هيكلة المذكرة القانونية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "حوكمة أفضل في الرياضة وتحسين أداء مجلس الإدارة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مبادئ الحوكمة في المنظمات الرياضية، أدوار المجلس والإدارة التنفيذية، اللجان والتفويض وصناعة القرار.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "المحاسبة للمنشآت الصغيرة والمتوسطة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "الدورة المحاسبية للمنشأة، تنظيم المستندات والقيود، المبيعات والمشتريات والمصروفات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "التداول الحجمي في سوق الأسهم",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مفهوم الحجم وعلاقته بالسعر، قراءة نشاط التداول، مناطق العرض والطلب.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "أساسيات التحليل المالي والتقييم",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "قراءة القوائم المالية، التحليل الأفقي والرأسي، النسب المالية وجودة الأرباح.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "التحليل التقني والتداول الذكي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "بنية السوق والاتجاهات، الدعم والمقاومة، النماذج والمؤشرات الفنية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "أسس ومبادئ المحاسبة المالية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "المعادلة المحاسبية والمفاهيم الأساسية، تحليل العمليات وتسجيل القيود، الترحيل وميزان المراجعة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "المحاسبة لغير المحاسبين",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "لغة المحاسبة والمصطلحات، فهم القوائم المالية، الإيرادات والتكاليف والربحية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "تداول الأوراق المالية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "أنواع الأوراق المالية والأسواق، آليات الأوامر والتنفيذ، قراءة معلومات السوق.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "محترف الإدارة المالية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "دور الإدارة المالية في المنشأة، التخطيط والموازنات، إدارة السيولة ورأس المال العامل.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "المالية لغير الماليين",
+     "duration": "3 أيام 18 ساعة",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+     "about": "المفاهيم المالية الأساسية، قراءة القوائم والمؤشرات، فهم التكلفة والهامش.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "المحاسبة العملية",
+     "duration": "3 أيام 18 ساعة",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+     "about": "المستندات والدورة المحاسبية، القيود اليومية والترحيل، تسويات الحسابات.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "فن صناعة الأفلام",
+     "duration": "3 أيام 18 ساعة",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+     "about": "تطوير الفكرة والمعالجة، كتابة المشهد والسيناريو المبسط، لغة الصورة وتكوين اللقطة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "الإعلامي المتميز",
+     "duration": "5 أيام 30 ساعة",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
+     "about": "هوية الإعلامي ومسؤوليته، إعداد الرسالة والبحث، التحرير والسرد الإعلامي.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "مهارات صيانة الأنظمة الميكانيكية في السيارات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "السلامة وأدوات الورشة، مبادئ المحرك وأنظمة التبريد والتزييت، أنظمة نقل الحركة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "أساسيات فن المكياج المؤقت والعناية بالبشرة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "السلامة والنظافة المهنية، أنواع البشرة والتحضير، الأدوات والمنتجات واستخدامها.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "فن قص وتصفيف الشعر والعناية به",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "السلامة وتعقيم الأدوات، أنواع الشعر وفروة الرأس، أساسيات القص والتقسيم.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "فن تصميم وتفصيل وخياطة الأزياء",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مبادئ التصميم والرسم، الأقمشة والخامات، أخذ القياسات وإعداد الباترون.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "أساسيات التحكم الإحصائي في العمليات وتحليل الجودة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مفهوم التباين في العمليات، جمع البيانات والتحقق منها، خرائط التحكم الأساسية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "برمجة وتشغيل المتحكمات المنطقية القابلة للبرمجة PLC",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مكونات أنظمة التحكم الصناعية، مداخل ومخارج PLC، منطق السلم والتعليمات الأساسية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "التصنيع الرشيق وتحسين كفاءة العمليات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "مبادئ القيمة والهدر، رسم تدفق القيمة، تنظيم موقع العمل 5S.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "اللغة الإنجليزية من المستوى التأسيسي إلى الاحتراف",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "من المستوى التأسيسي إلى الاحتراف؛ اختبار قصير يساعد على تحديد مستوى البداية المناسب، وكل مستوى 30 يومًا و40 ساعة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "الاستعداد لاختبار STEP",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "التعرف إلى بنية الاختبار وإدارة الوقت، مهارات فهم المقروء، الاستماع واستخلاص المعنى.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "للعمل المكتبي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "طوّر مهارات الحاسب وإدخال البيانات والمستندات لاحتياجات الوظائف الإدارية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "للتواصل باللغة الإنجليزية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "ابدأ باختبار تحديد مستوى، ثم التحق بالمستوى الذي يناسب خبرتك الحالية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "للعمل المالي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "اختر بين تطبيقات المحاسبة في Excel والتدريب الأوسع في الإدارة المالية.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "جميع مجالات التدريب",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "اختر المجال للانتقال إلى قائمة دوراته داخل هذه الصفحة.",
+     "source": "https://sai.com.sa/training-courses/"
+    },
+    {
+     "title": "هل تبحث عن تدريب لفريقك؟",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "ناقش احتياج المنشأة مع فريق SAI لتصميم وتنفيذ برنامج تدريبي يناسب الموظفين وأهداف العمل.",
+     "source": "https://sai.com.sa/training-courses/"
+    }
+   ]
+  },
+  {
+   "slug": "lsa",
+   "name": "معهد إل إس إيه للتدريب",
+   "latin": "LSA Training",
+   "type": "معهد تدريب مهني",
+   "country": "الإمارات",
+   "cc": "ae",
+   "city": "دبي",
+   "address": "دبي، الإمارات العربية المتحدة",
+   "phones": [
+    "+971544661188",
+    "+971502406406"
+   ],
+   "emails": [
+    "lsa.training.ae@gmail.com"
+   ],
+   "site": "https://www.lsatraining.ae/ar",
+   "specialities": [
+    "تدريب مهني",
+    "تربية خاصة ودعم التعلم",
+    "تنمية الطفل"
+   ],
+   "services": [
+    "دورات معتمدة من هيئة المعرفة والتنمية البشرية",
+    "تدريب أفراد وشركات",
+    "ورش عمل مجانية",
+    "استشارات"
+   ],
+   "about": "معهد تدريب مهني في دبي معتمد من هيئة المعرفة والتنمية البشرية، يقدّم أكثر من ٢٠ برنامجًا تدريبيًا في دعم التعلم والتربية الخاصة وتنمية الطفل، بالعربية والإنجليزية، عن بعد وحضوريًا، ويعلن ساعات كل دورة ورسومها على الموقع.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.lsatraining.ae/ar"
+    },
+    {
+     "label": "صفحة الدورات",
+     "url": "https://www.lsatraining.ae/ar/courses"
+    },
+    {
+     "label": "صفحة التواصل",
+     "url": "https://www.lsatraining.ae/ar/contact"
+    }
+   ],
+   "courses": [
+    {
+     "title": "مهارات مساعدي دعم التعلم (٢٠٠ ساعة)",
+     "duration": "٢٠٠ ساعة",
+     "delivery": "حضوري أو عن بعد",
+     "price": "5,000",
+     "currency": "درهم",
+     "accreditation": "معتمد من هيئة المعرفة",
+     "about": "برنامج مساعد دعم التعلم بإجمالي ٢٠٠ ساعة تدريبية.",
+     "source": "https://www.lsatraining.ae/ar/courses"
+    },
+    {
+     "title": "مهارات مساعد دعم التعلم (٨٠ ساعة)",
+     "duration": "٨٠ ساعة",
+     "delivery": "حضوري أو عن بعد",
+     "price": "3,500",
+     "currency": "درهم",
+     "accreditation": "معتمد من هيئة المعرفة",
+     "about": "برنامج مساعد دعم التعلم بإجمالي ٨٠ ساعة تدريبية.",
+     "source": "https://www.lsatraining.ae/ar/courses"
+    },
+    {
+     "title": "مهارات مساعدي دعم التعلم (٦٠ ساعة)",
+     "duration": "٦٠ ساعة",
+     "delivery": "حضوري أو عن بعد",
+     "price": "2,500",
+     "currency": "درهم",
+     "accreditation": "معتمد من هيئة المعرفة",
+     "about": "برنامج مساعد دعم التعلم بإجمالي ٦٠ ساعة تدريبية.",
+     "source": "https://www.lsatraining.ae/ar/courses"
+    },
+    {
+     "title": "رعاية الطفولة المبكرة",
+     "duration": "٦٠ ساعة",
+     "delivery": "حضوري أو عن بعد",
+     "price": "3,000",
+     "currency": "درهم",
+     "accreditation": "معتمد من هيئة المعرفة",
+     "about": "دورة في رعاية الطفولة المبكرة ضمن مسار التعليم والتدريس وتنمية الطفل.",
+     "source": "https://www.lsatraining.ae/ar/courses"
+    },
+    {
+     "title": "اكتشاف المواهب ورعايتها والتميز",
+     "duration": "٤٠ ساعة",
+     "delivery": "حضوري أو عن بعد",
+     "price": "2,000",
+     "currency": "درهم",
+     "accreditation": "معتمد من هيئة المعرفة",
+     "about": "دورة في اكتشاف المواهب ورعايتها ضمن مسار التعليم والتدريس وتنمية الطفل.",
+     "source": "https://www.lsatraining.ae/ar/courses"
+    },
+    {
+     "title": "التكامل الحسي والعلاج الوظيفي للتوحد",
+     "duration": "٤٠ ساعة",
+     "delivery": "حضوري أو عن بعد",
+     "price": "2,000",
+     "currency": "درهم",
+     "accreditation": "معتمد من هيئة المعرفة",
+     "about": "دورة في التكامل الحسي والعلاج الوظيفي ضمن مسار التربية الخاصة والتوحد ودعم الأسرة.",
+     "source": "https://www.lsatraining.ae/ar/courses"
+    }
+   ]
+  },
+  {
+   "slug": "atracad",
+   "name": "الأكاديمية المتقدمة للتدريب",
+   "latin": "ATRACAD",
+   "type": "أكاديمية تدريب",
+   "country": "عُمان",
+   "cc": "om",
+   "city": "مسقط",
+   "address": "الخوض، مسقط، سلطنة عُمان",
+   "phones": [
+    "+96896921921"
+   ],
+   "emails": [
+    "info@atracad.com"
+   ],
+   "site": "https://atracad.com/",
+   "specialities": [
+    "تطوير إداري",
+    "تقنية معلومات",
+    "إدارة مشاريع",
+    "سلامة وصحة مهنية",
+    "جودة",
+    "ريادة أعمال"
+   ],
+   "services": [
+    "دورات قصيرة ودبلومات تأهيلية",
+    "برامج مخصصة داخل مقر المؤسسة",
+    "استشارات وخدمات أمن معلومات"
+   ],
+   "about": "أكاديمية في الخوض بمسقط، تقول إنها معتمدة من وزارة التعليم العالي والبحث العلمي والابتكار، ولديها أكثر من ١٩٠ دورة وبرنامجًا في ١٤ تخصصًا، وتنشر مواعيد الدفعات وساعات كل دورة ورسومها بالريال العماني.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://atracad.com/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "إدارة الوقت",
+     "duration": "١٥ ساعة",
+     "delivery": "أونلاين",
+     "price": "75",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في الإدارة العامة والمهارات الناعمة، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "مستقبل العمل والذكاء الاصطناعي",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "275",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في الذكاء الاصطناعي والتعلم الآلي، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "مهارات العرض والتقديم",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "200",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في الإدارة العامة والمهارات الناعمة، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "حوكمة تقنية المعلومات وإدارة المخاطر الرقمية",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "250",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في تقنية المعلومات والتحول الرقمي، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "تحليل البيانات التنبؤي باستخدام الذكاء الاصطناعي",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "275",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في الذكاء الاصطناعي والتعلم الآلي، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "مهارات التواصل غير اللفظي ولغة الجسد",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "200",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في الإدارة العامة والمهارات الناعمة، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "إدارة التميز المؤسسي وفق نماذج الجودة الشاملة",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "210",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في القيادة والتخطيط الاستراتيجي، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "إدارة أصحاب المصلحة في المشاريع",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "220",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في إدارة المشاريع، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "أساسيات هندسة السلامة والحريق",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "260",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في البرامج الهندسية والفنية والصيانة، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "مهارات العرض التقديمي أمام المستثمرين",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "215",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في ريادة الأعمال، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    },
+    {
+     "title": "منهجية ستة سيجما الحزام الأخضر",
+     "duration": "٢٥ ساعة",
+     "delivery": "قاعة تدريب في مسقط",
+     "price": "270",
+     "currency": "ريال عماني",
+     "accreditation": "معتمد من وزارة التعليم العالي",
+     "about": "دورة في إدارة الجودة والمعايير الدولية، بدفعة تبدأ ٢٧ ديسمبر ٢٠٢٦.",
+     "source": "https://atracad.com/"
+    }
+   ]
+  },
+  {
+   "slug": "polyglot-om",
+   "name": "معهد بوليغلوت عمان",
+   "latin": "Polyglot Institute Oman",
+   "type": "معهد تدريب",
+   "country": "عُمان",
+   "cc": "om",
+   "city": "مسقط",
+   "address": "مسقط: الخوض والوطية والرسيل، وفروع في صحار وصلالة وعبري",
+   "phones": [
+    "+96824666666"
+   ],
+   "emails": [
+    "info@polyglot.org"
+   ],
+   "site": "https://pi.om/ar/",
+   "specialities": [
+    "سلامة وصحة مهنية",
+    "لغات",
+    "محاسبة ومالية",
+    "تقنية معلومات",
+    "تطوير إداري",
+    "تدريب المدربين"
+   ],
+   "services": [
+    "دورات معتمدة دوليًا في الصحة والسلامة المهنية",
+    "اللغة الإنجليزية والآيلتس",
+    "تدريب المعلمين (سيلتا)",
+    "المحاسبة (أكا)",
+    "تقنية المعلومات والقيادة",
+    "الدبلومات المهنية"
+   ],
+   "about": "معهد في عُمان يعمل منذ ١٩٧٥، يقدّم دورات معتمدة دوليًا في الصحة والسلامة المهنية واللغة الإنجليزية والآيلتس وتدريب المعلمين والمحاسبة وتقنية المعلومات والقيادة والدبلومات المهنية، في فروع بمسقط (الخوض والوطية والرسيل) وصحار وصلالة وعبري، وأونلاين.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://pi.om/ar/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "التحضير لاختبار الآيلتس",
+     "duration": "",
+     "delivery": "حضوري في مسقط وصحار وصلالة أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "دورة تحضير لمهارات الآيلتس الأربع مع اختبارات تجريبية.",
+     "source": "https://pi.om/ar/"
+    },
+    {
+     "title": "اختبار الآيلتس على الكمبيوتر",
+     "duration": "",
+     "delivery": "في مسقط وصحار وصلالة",
+     "price": "110",
+     "currency": "ريال عماني",
+     "accreditation": "اختبار دولي",
+     "about": "اختبار الآيلتس على الكمبيوتر في فروع المعهد، بسعر معلن على الموقع.",
+     "source": "https://pi.om/ar/"
+    },
+    {
+     "title": "الإنجليزية العامة والمحادثة ولغة الأعمال",
+     "duration": "",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "دورات لغة إنجليزية لجميع المستويات: عامة ومحادثة ولغة أعمال.",
+     "source": "https://pi.om/ar/"
+    },
+    {
+     "title": "الإنجليزية للأطفال",
+     "duration": "",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "برامج تفاعلية للأطفال مع مدرسة صيفية وشتوية.",
+     "source": "https://pi.om/ar/"
+    },
+    {
+     "title": "نيبوش في الصحة والسلامة المهنية",
+     "duration": "",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة دولية",
+     "about": "دورة معتمدة دوليًا في الصحة والسلامة المهنية.",
+     "source": "https://pi.om/ar/"
+    },
+    {
+     "title": "تدريب المعلمين (سيلتا)",
+     "duration": "",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة دولية",
+     "about": "دورة تدريب معلمي اللغة الإنجليزية.",
+     "source": "https://pi.om/ar/"
+    },
+    {
+     "title": "المحاسبة (أكا)",
+     "duration": "",
+     "delivery": "حضوري أو أونلاين",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادة دولية",
+     "about": "دورات المحاسبة المهنية المعتمدة.",
+     "source": "https://pi.om/ar/"
+    }
+   ]
+  },
+  {
+   "slug": "rwaq-om",
+   "name": "معهد رِواق للتدريب",
+   "latin": "Rawaq Training Institute",
+   "type": "معهد تدريب",
+   "country": "عُمان",
+   "cc": "om",
+   "city": "السيب",
+   "address": "سلطنة عمان، ولاية السيب، الخوض السابعة، بجوار المحكمة الكبرى",
+   "phones": [
+    "+96892355520"
+   ],
+   "emails": [
+    "info@rti-om.com"
+   ],
+   "site": "https://rwaq-om.com/",
+   "specialities": [
+    "تطوير إداري",
+    "تقنية",
+    "ريادة أعمال"
+   ],
+   "services": [
+    "برامج تقنية وإدارية",
+    "فترتان صباحية ومسائية",
+    "باقات أسعار للمجموعات والجهات",
+    "حقائب تدريبية مخصصة"
+   ],
+   "about": "معهد تدريبي في ولاية السيب بمسقط، يقول إنه معتمد رسميًا من وزارة العمل، ويقدّم برامج تقنية وإدارية بفترتين صباحية ومسائية، وخصومات للمجموعات والجهات الحكومية والخاصة، وحقائب تدريبية مصممة حسب الطلب.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://rwaq-om.com/"
+    }
+   ],
+   "courses": []
+  }
+ ]
+}

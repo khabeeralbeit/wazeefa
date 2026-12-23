@@ -278,6 +278,39 @@
      "accreditation": "",
      "about": "دورة تعرّفها الأكاديمية بأنها أساس متين في إدارة الموارد البشرية، وهي الدورة المميزة على صفحتها.",
      "source": "https://talentohr.net/ar-academy/"
+    },
+    {
+     "title": "تحليل الاحتياجات التدريبية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://talentohr.net/ar-academy/"
+    },
+    {
+     "title": "ورش عمل تدريبية مخصصة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://talentohr.net/ar-academy/"
+    },
+    {
+     "title": "تطوير القيادات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://talentohr.net/ar-academy/"
     }
    ]
   },
@@ -881,7 +914,8 @@
      "currency": "",
      "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
      "about": "أساسيات الحاسب ونظام التشغيل، الطباعة العربية والإنجليزية ورفع السرعة والدقة، تنسيق المستندات ومعالجة النصوص.",
-     "source": "https://sai.com.sa/training-courses/"
+     "source": "https://sai.com.sa/training-courses/",
+     "accred": "tvtc"
     },
     {
      "title": "استخدام الحاسب في الأعمال المكتبية",
@@ -891,7 +925,8 @@
      "currency": "",
      "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
      "about": "بيئة العمل الرقمية وإدارة الملفات، إعداد المستندات والنماذج، الجداول الإلكترونية والحسابات الأساسية.",
-     "source": "https://sai.com.sa/training-courses/"
+     "source": "https://sai.com.sa/training-courses/",
+     "accred": "tvtc"
     },
     {
      "title": "مدخل بيانات",
@@ -901,7 +936,8 @@
      "currency": "",
      "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
      "about": "مبادئ إدخال البيانات، مهارات لوحة المفاتيح، الدقة والتحقق من البيانات.",
-     "source": "https://sai.com.sa/training-courses/"
+     "source": "https://sai.com.sa/training-courses/",
+     "accred": "tvtc"
     },
     {
      "title": "مقدمة في تطبيقات الحاسب",
@@ -931,7 +967,8 @@
      "currency": "",
      "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
      "about": "تنظيم البيانات المحاسبية في Excel، الدوال والصيغ المالية الأساسية، إعداد القيود والجداول المساندة.",
-     "source": "https://sai.com.sa/training-courses/"
+     "source": "https://sai.com.sa/training-courses/",
+     "accred": "tvtc"
     },
     {
      "title": "تطبيقات الحاسب الآلي ومهارات إدخال البيانات",
@@ -1341,7 +1378,8 @@
      "currency": "",
      "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
      "about": "المفاهيم المالية الأساسية، قراءة القوائم والمؤشرات، فهم التكلفة والهامش.",
-     "source": "https://sai.com.sa/training-courses/"
+     "source": "https://sai.com.sa/training-courses/",
+     "accred": "tvtc"
     },
     {
      "title": "المحاسبة العملية",
@@ -1351,7 +1389,8 @@
      "currency": "",
      "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
      "about": "المستندات والدورة المحاسبية، القيود اليومية والترحيل، تسويات الحسابات.",
-     "source": "https://sai.com.sa/training-courses/"
+     "source": "https://sai.com.sa/training-courses/",
+     "accred": "tvtc"
     },
     {
      "title": "فن صناعة الأفلام",
@@ -1361,7 +1400,8 @@
      "currency": "",
      "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
      "about": "تطوير الفكرة والمعالجة، كتابة المشهد والسيناريو المبسط، لغة الصورة وتكوين اللقطة.",
-     "source": "https://sai.com.sa/training-courses/"
+     "source": "https://sai.com.sa/training-courses/",
+     "accred": "tvtc"
     },
     {
      "title": "الإعلامي المتميز",
@@ -1371,7 +1411,8 @@
      "currency": "",
      "accreditation": "شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني",
      "about": "هوية الإعلامي ومسؤوليته، إعداد الرسالة والبحث، التحرير والسرد الإعلامي.",
-     "source": "https://sai.com.sa/training-courses/"
+     "source": "https://sai.com.sa/training-courses/",
+     "accred": "tvtc"
     },
     {
      "title": "مهارات صيانة الأنظمة الميكانيكية في السيارات",
@@ -1567,7 +1608,8 @@
      "currency": "درهم",
      "accreditation": "معتمد من هيئة المعرفة",
      "about": "برنامج مساعد دعم التعلم بإجمالي ٢٠٠ ساعة تدريبية.",
-     "source": "https://www.lsatraining.ae/ar/courses"
+     "source": "https://www.lsatraining.ae/ar/courses",
+     "accred": "khda"
     },
     {
      "title": "مهارات مساعد دعم التعلم (٨٠ ساعة)",
@@ -1577,7 +1619,8 @@
      "currency": "درهم",
      "accreditation": "معتمد من هيئة المعرفة",
      "about": "برنامج مساعد دعم التعلم بإجمالي ٨٠ ساعة تدريبية.",
-     "source": "https://www.lsatraining.ae/ar/courses"
+     "source": "https://www.lsatraining.ae/ar/courses",
+     "accred": "khda"
     },
     {
      "title": "مهارات مساعدي دعم التعلم (٦٠ ساعة)",
@@ -1587,7 +1630,8 @@
      "currency": "درهم",
      "accreditation": "معتمد من هيئة المعرفة",
      "about": "برنامج مساعد دعم التعلم بإجمالي ٦٠ ساعة تدريبية.",
-     "source": "https://www.lsatraining.ae/ar/courses"
+     "source": "https://www.lsatraining.ae/ar/courses",
+     "accred": "khda"
     },
     {
      "title": "رعاية الطفولة المبكرة",
@@ -1597,7 +1641,8 @@
      "currency": "درهم",
      "accreditation": "معتمد من هيئة المعرفة",
      "about": "دورة في رعاية الطفولة المبكرة ضمن مسار التعليم والتدريس وتنمية الطفل.",
-     "source": "https://www.lsatraining.ae/ar/courses"
+     "source": "https://www.lsatraining.ae/ar/courses",
+     "accred": "khda"
     },
     {
      "title": "اكتشاف المواهب ورعايتها والتميز",
@@ -1607,7 +1652,8 @@
      "currency": "درهم",
      "accreditation": "معتمد من هيئة المعرفة",
      "about": "دورة في اكتشاف المواهب ورعايتها ضمن مسار التعليم والتدريس وتنمية الطفل.",
-     "source": "https://www.lsatraining.ae/ar/courses"
+     "source": "https://www.lsatraining.ae/ar/courses",
+     "accred": "khda"
     },
     {
      "title": "التكامل الحسي والعلاج الوظيفي للتوحد",
@@ -1617,7 +1663,8 @@
      "currency": "درهم",
      "accreditation": "معتمد من هيئة المعرفة",
      "about": "دورة في التكامل الحسي والعلاج الوظيفي ضمن مسار التربية الخاصة والتوحد ودعم الأسرة.",
-     "source": "https://www.lsatraining.ae/ar/courses"
+     "source": "https://www.lsatraining.ae/ar/courses",
+     "accred": "khda"
     }
    ]
   },
@@ -1669,7 +1716,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "مستقبل العمل والذكاء الاصطناعي",
@@ -1682,7 +1730,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "مهارات العرض والتقديم",
@@ -1695,7 +1744,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "حوكمة تقنية المعلومات وإدارة المخاطر الرقمية",
@@ -1708,7 +1758,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "تحليل البيانات التنبؤي باستخدام الذكاء الاصطناعي",
@@ -1721,7 +1772,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "مهارات التواصل غير اللفظي ولغة الجسد",
@@ -1734,7 +1786,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "إدارة التميز المؤسسي وفق نماذج الجودة الشاملة",
@@ -1747,7 +1800,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "إدارة أصحاب المصلحة في المشاريع",
@@ -1760,7 +1814,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "أساسيات هندسة السلامة والحريق",
@@ -1773,7 +1828,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "مهارات العرض التقديمي أمام المستثمرين",
@@ -1786,7 +1842,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     },
     {
      "title": "منهجية ستة سيجما الحزام الأخضر",
@@ -1799,7 +1856,8 @@
      "source": "https://atracad.com/",
      "dates": [
       "٢٧ ديسمبر ٢٠٢٦"
-     ]
+     ],
+     "accred": "mohe-om"
     }
    ]
   },
@@ -2040,6 +2098,61 @@
      "accreditation": "",
      "about": "برنامج لإعداد المدربين، تذكر المؤسسة أنه معتمد من جهة تدريب أمريكية.",
      "source": "https://www.etdcfoundation.com/home"
+    },
+    {
+     "title": "برنامج ريادة الأعمال وتأسيس المشروع",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.etdcfoundation.com/home"
+    },
+    {
+     "title": "برنامج إدارة الموارد البشرية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.etdcfoundation.com/home"
+    },
+    {
+     "title": "برنامج المحاسبة لغير المحاسبين",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.etdcfoundation.com/home"
+    },
+    {
+     "title": "برنامج مهارات الإدارة الحديثة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.etdcfoundation.com/home"
+    },
+    {
+     "title": "برنامج إعداد المدرب المعتمد",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.etdcfoundation.com/home"
     }
    ]
   },
@@ -2123,7 +2236,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "دمج الذكاء الاصطناعي في الأعمال (برنامج متوسط)",
@@ -2133,7 +2247,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "قيادة الذكاء الاصطناعي والتحول (برنامج متقدم)",
@@ -2143,7 +2258,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "أساسيات التسويق الرقمي (برنامج مبتدئ)",
@@ -2153,7 +2269,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "أخصائي التسويق الرقمي (برنامج متوسط)",
@@ -2163,7 +2280,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "استراتيجية وقيادة التسويق الرقمي (برنامج متقدم)",
@@ -2173,7 +2291,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "تدريب إدارة الفنادق (برنامج مبتدئ)",
@@ -2183,7 +2302,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "تدريب إدارة الفنادق (برنامج متوسط)",
@@ -2193,7 +2313,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "تدريب إدارة الفنادق (برنامج متقدم)",
@@ -2203,7 +2324,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "الاستقبال الفندقي وعمليات المكتب الأمامي",
@@ -2213,7 +2335,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "أساسيات خدمة العملاء",
@@ -2223,7 +2346,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "مهارات المال الرقمي",
@@ -2233,7 +2357,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "أساسيات الأمن السيبراني",
@@ -2243,7 +2368,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "إدارة الأعمال (برنامج متوسط)",
@@ -2253,7 +2379,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     },
     {
      "title": "إدارة الأعمال (برنامج متقدم)",
@@ -2263,7 +2390,8 @@
      "currency": "",
      "accreditation": "مرخّص من هيئة المعرفة",
      "about": "برنامج من برامج المعهد المنشورة على صفحة الدورات الرسمية.",
-     "source": "https://icbai.ae/courses/"
+     "source": "https://icbai.ae/courses/",
+     "accred": "khda"
     }
    ]
   },
@@ -2340,7 +2468,162 @@
      "url": "https://www.arbiahrtraining.com/"
     }
    ],
-   "courses": []
+   "courses": [
+    {
+     "title": "الدبلوم المتقدم لتأهيل المدير التنفيذي المحترف",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دبلومة السلامة والصحة المهنية بالمستشفيات والمراكز الصحية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة التأهيل لشهادة النيبوش للسلامة والصحة المهنية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة الأوشا المتخصصة في السلامة والصحة المهنية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دبلوم الجدارات الأساسية للتخطيط الاستراتيجي والتغيير للقيادات العليا",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة إشهار مواقع الإنترنت (تحسين محركات البحث)",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة تسعير المنتجات والخدمات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة البرمجة اللغوية العصبية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة إعداد القادة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة إرشاد وتأهيل للآباء: فن التعامل مع المراهقين",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة إعداد لايف كوتش معتمد",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دبلومة إعداد أخصائي التخاطب",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة إدارة الوقت وضغوط العمل",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    },
+    {
+     "title": "دورة استراتيجيات تسعير المنتجات والخدمات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.arbiahrtraining.com/"
+    }
+   ]
   },
   {
    "slug": "leanon-hub",
@@ -2376,7 +2659,63 @@
      "url": "https://www.leanonhub.com/ar/solutions/training-programs"
     }
    ],
-   "courses": []
+   "courses": [
+    {
+     "title": "برنامج تدريب المديرين الجدد على القيادة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.leanonhub.com/ar/solutions/training-programs"
+    },
+    {
+     "title": "برنامج إدارة الأداء للفرق",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.leanonhub.com/ar/solutions/training-programs"
+    },
+    {
+     "title": "برنامج مهارات المبيعات للفرق",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.leanonhub.com/ar/solutions/training-programs"
+    },
+    {
+     "title": "برنامج تطوير الأعمال",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.leanonhub.com/ar/solutions/training-programs"
+    },
+    {
+     "title": "برنامج الجاهزية للأسواق",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://www.leanonhub.com/ar/solutions/training-programs"
+    }
+   ]
   },
   {
    "slug": "voe",
@@ -2658,6 +2997,28 @@
      "field": "hr",
      "about": "برنامج تحضير لشهادات المحترف والمحترف المتقدم في الموارد البشرية الصادرة من معهد شهادات الموارد البشرية.",
      "source": "https://egy-cham.org/en/training/hrci-certifications"
+    },
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية الدولي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "hr",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://egy-cham.org/en/training/hrci-certifications"
+    },
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية الدولي المتقدم",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "hr",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
+     "source": "https://egy-cham.org/en/training/hrci-certifications"
     }
    ]
   },
@@ -2741,6 +3102,17 @@
      "accred": "shrm",
      "field": "hr",
      "about": "دورة تحضير لشهادة المحترف المعتمد من جمعية إدارة الموارد البشرية.",
+     "source": "https://www.jobeex.info/"
+    },
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية العالمي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "hr",
+     "about": "دورة منشورة على الموقع الرسمي للجهة.",
      "source": "https://www.jobeex.info/"
     }
    ]
@@ -3470,6 +3842,495 @@
      "field": "data",
      "about": "مسار تدريبي في الروبوتات ضمن مسارات الأكاديمية.",
      "source": "https://tuwaiq.edu.sa/"
+    }
+   ]
+  },
+  {
+   "slug": "newhorizons-cairo",
+   "name": "نيو هورايزن القاهرة",
+   "latin": "New Horizons Cairo",
+   "type": "شركة تدريب",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "القاهرة",
+   "address": "المهندسين: ٧٦ شارع جامعة الدول العربية، الدور الرابع — ومدينة نصر: ٥٠ شارع عباس العقاد",
+   "phones": [
+    "+20222718615"
+   ],
+   "emails": [
+    "info@newhorizons.com.eg"
+   ],
+   "site": "https://www.nhcairo.com/",
+   "specialities": [
+    "حاسب وتقنية",
+    "بيانات وذكاء اصطناعي"
+   ],
+   "fields": [
+    "data"
+   ],
+   "services": [
+    "دورات تقنية معتمدة من الموردين",
+    "مسارات تحضير للشهادات المهنية",
+    "تدريب في فرعي المهندسين ومدينة نصر"
+   ],
+   "about": "مركز تدريب تقني في المهندسين ومدينة نصر بالقاهرة، ومُوزّع معتمد لمحتوى جمعية إدارة الموارد البشرية الأمريكية، ويقدّم دورات في الأنظمة السحابية وقواعد البيانات والذكاء الاصطناعي وإدارة الأنظمة، ومسارات تحضير للشهادات المهنية.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.nhcairo.com/"
+    },
+    {
+     "label": "قائمة الدورات",
+     "url": "https://www.nhcairo.com/training-and-certifications"
+    }
+   ],
+   "courses": [
+    {
+     "title": "أساسيات تحليل البيانات بإحصاءات IBM",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "أتمتة الإدارة ببرمجة ويندوز",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "تصميم ونشر خادم البريد للشركات",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة الهويات بخادم ويندوز",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة بيئات العمل بسياسات المجموعة",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "كتابة التقارير بأدوات التقارير — المستوى الأول",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "كتابة التقارير بأدوات التقارير — المستوى الثاني",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "استخدام بيئة العمل التعاونية للمستخدم المتقدم",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "تطبيقات مايكروسوفت منخفضة الكود",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة قواعد البيانات",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "البرمجة بلغات الويب",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "تثبيت وتشغيل خوادم ويندوز",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة ويندوز ١١",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة الأجهزة بنظام مركز الإدارة",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة حزمة المكتب السحابية",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة بيئة العمل التعاونية",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "الاستعلام عن البيانات بلغة قواعد البيانات",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة خوادم ويندوز",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة أجهزة المؤسسة بأداة مايكروسوفت",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "تصميم حلول أعمال بالذكاء الاصطناعي",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "تحويل تجربة مراكز الاتصال بالذكاء الاصطناعي",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "مقدمة في المالية داخل أنظمة إدارة العلاقات",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "مقدمة في المبيعات داخل أنظمة إدارة العلاقات",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "مقدمة في الخدمة داخل أنظمة إدارة العلاقات",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "مقدمة في إدارة سلسلة الإمداد داخل الأنظمة",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "تأمين وحوكمة وكلاء الذكاء الاصطناعي",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "إدارة مركز اتصال حديث",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "تحويل مسارات العمل بالذكاء الاصطناعي التوليدي",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    },
+    {
+     "title": "قيادة التحول بالذكاء الاصطناعي في المؤسسة",
+     "duration": "",
+     "delivery": "حضوري في القاهرة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من قائمة الدورات المنشورة على موقع المركز.",
+     "source": "https://www.nhcairo.com/training-and-certifications"
+    }
+   ]
+  },
+  {
+   "slug": "eslsca",
+   "name": "جامعة إسلاسكا — التعليم التنفيذي",
+   "latin": "ESLSCA University",
+   "type": "جامعة",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "القاهرة",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://eslsca.edu.eg/executive-education/individual-and-organizational",
+   "specialities": [
+    "MBA ودراسات عليا",
+    "موارد بشرية",
+    "محاسبة ومالية",
+    "تطوير إداري"
+   ],
+   "fields": [
+    "hr",
+    "finance",
+    "corporate",
+    "mba"
+   ],
+   "services": [
+    "دورات تنفيذية للأفراد والشركات",
+    "مسارات شهادات دولية: إدارة المشاريع، الموارد البشرية، الإدارة الرشيقة، المحاسبة الإدارية",
+    "دورات في البنوك والمالية وعلوم البيانات والمهارات الناعمة واللغة الإنجليزية"
+   ],
+   "about": "مدرسة التعليم التنفيذي في جامعة إسلاسكا، وتقدّم دورات للأفراد والشركات في البنوك والمالية وعلوم البيانات والمهارات الناعمة واللغة الإنجليزية، ومسارات لشهادات دولية، وهي مقدّم معتمد لتحضير شهادات معهد شهادات الموارد البشرية حسب صفحتها.",
+   "sources": [
+    {
+     "label": "صفحة التعليم التنفيذي",
+     "url": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    }
+   ],
+   "courses": [
+    {
+     "title": "التحضير لشهادة إدارة المشاريع الاحترافية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "مسار تحضير لشهادة إدارة المشاريع الاحترافية ضمن برامج التعليم التنفيذي.",
+     "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    },
+    {
+     "title": "التحضير لشهادة محترف الموارد البشرية الدولي",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "معهد شهادات الموارد البشرية",
+     "accred": "hrci",
+     "field": "hr",
+     "about": "مسار تحضير لشهادة محترف الموارد البشرية الدولي، والجامعة مقدّم معتمد لتحضير الشهادة.",
+     "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    },
+    {
+     "title": "شهادة المحاسب الإداري المعتمد",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "finance",
+     "about": "مسار تحضير لشهادة المحاسب الإداري المعتمد.",
+     "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    },
+    {
+     "title": "شهادة الإدارة الرشيقة المعتمدة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "مسار تحضير لشهادة الإدارة الرشيقة المعتمدة.",
+     "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    },
+    {
+     "title": "دورات البنوك والمالية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "finance",
+     "about": "مجموعة دورات في البنوك والمالية ضمن مسارات التعليم التنفيذي.",
+     "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    },
+    {
+     "title": "دورات علوم البيانات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "مجموعة دورات في علوم البيانات ضمن مسارات التعليم التنفيذي.",
+     "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    },
+    {
+     "title": "دورات المهارات الناعمة",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "مجموعة دورات في المهارات الناعمة للأفراد والشركات.",
+     "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    },
+    {
+     "title": "دورات اللغة الإنجليزية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "languages",
+     "about": "دورات لغة إنجليزية ضمن مسارات التعليم التنفيذي.",
+     "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
     }
    ]
   }

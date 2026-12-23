@@ -221,6 +221,7 @@ function hub(){
         <a class="tile" href="/wazeefa/training/companies/">شركات التدريب والاستشارات</a>
         <a class="tile" href="/wazeefa/training/courses/">الكورسات والدبلومات المعتمدة</a>
         <a class="tile" href="/wazeefa/training/saudi/">التدريب في السعودية</a>
+        <a class="tile" href="/wazeefa/training/keywords/">أشهر عمليات البحث</a>
         <a class="tile" href="/wazeefa/training/accreditation/">جهات الاعتماد</a>
         <a class="tile" href="/wazeefa/training/methodology/">المصادر والمراجعة</a>
       </div>
@@ -472,6 +473,60 @@ function coursePage(x){
 }
 
 
+
+// ===== صفحات الكلمات المفتاحية =====
+const KEYWORDS = [
+  {slug:'riyadh', h:'دورات تدريبية في الرياض', intro:'كل الكورسات المنشورة عندنا في جهات مقرها الرياض، بسعرها ومدتها واعتمادها لو معلنين.', test:x=>x.company.city==='الرياض'},
+  {slug:'jeddah', h:'دورات تدريبية في جدة', intro:'كورسات وبرامج في جهات مقرها جدة، من الحاسب والإدارة إلى الإطفاء والسلامة.', test:x=>x.company.city==='جدة'},
+  {slug:'tvtc', h:'شهادة معتمدة من التدريب التقني والمهني', intro:'الفرق بين شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني وشهادة مركز خاص كبير. دي الكورسات المنشورة عندنا باعتماد رسمي منها.', test:x=>x.accred==='tvtc'},
+  {slug:'hr-certified', h:'دورة موارد بشرية معتمدة', intro:'دورات الموارد البشرية المنشورة عندنا، ومنها تحضير الشهادات الدولية، مع جهة الاعتماد والمدة والسعر لو معلن.', test:x=>x.field==='hr'},
+  {slug:'online', h:'دورات أونلاين بشهادة', intro:'كورسات بتتدرّس أونلاين أو ببث مباشر، وتنفع من أي مكان في مصر أو الخليج.', test:x=>(x.delivery||'').includes('أونلاين')},
+  {slug:'employment', h:'تدريب منتهي بالتوظيف', intro:'برامج بتربط التدريب بالتوظيف أو بمكافأة أثناء التدريب. أهم حاجة لأي حد بيدوّر على شغل بعد الكورس.', test:x=>x.employment},
+  {slug:'accounting', h:'دورات محاسبة ومالية معتمدة', intro:'دورات المحاسبة والتحليل المالي المنشورة عندنا في مصر والخليج.', test:x=>x.field==='finance'},
+  {slug:'safety', h:'دورات سلامة وصحة مهنية', intro:'دورات السلامة والصحة المهنية والإطفاء والأمن الصناعي، ودي من أكتر المجالات طلبًا في الخليج.', test:x=>x.field==='safety'},
+  {slug:'hr-international-egypt', h:'شهادات الموارد البشرية الدولية في مصر', intro:'الجهات في مصر اللي بتدرّس شهادات الموارد البشرية الأمريكية والبريطانية، بعناوينها وطرق التواصل المنشورة عندها.', test:x=>x.company.country==='مصر' && ['hrci','shrm','cipd'].includes(x.accred||'')},
+];
+function keywordPage(k){
+  const list = allCourses.filter(k.test);
+  if (list.length < 2) return null;
+  const comps = [...new Set(list.map(x=>x.company.slug))].map(sl=>DATA.companies.find(c=>c.slug===sl));
+  return page({file:`training/keywords/${k.slug}/index.html`,
+    title:`${k.h} — جهات وكورسات بمصادرها | وظيفة`,
+    desc:`${k.h}: ${digits(list.length)} كورس منشور من ${digits(comps.length)} جهة، بالمدة والسعر وجهة الاعتماد والمصدر الرسمي.`,
+    canonical:`${BASE}/training/keywords/${k.slug}/`,
+    body:`<div class="wrap">
+      <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / <a href="/wazeefa/training/keywords/">أشهر عمليات البحث</a> / ${esc(k.h)}</p>
+      <h1>${esc(k.h)}</h1>
+      <p class="pre">${esc(k.intro)}</p>
+      <div class="stats">
+        <div class="stat"><b>${digits(list.length)}</b><span>كورس</span></div>
+        <div class="stat"><b>${digits(comps.length)}</b><span>جهة</span></div>
+        <div class="stat"><b>${digits([...new Set(comps.map(c=>c.country))].length)}</b><span>دول</span></div>
+      </div>
+      <div class="list">${list.map(x=>`<a class="card jobcard" href="/wazeefa/training/courses/${x.slug}/" style="display:block;color:inherit">
+        <div class="jobtop"><h3>${esc(ar(x.title))}</h3><span class="when">${x.duration?esc(ar(x.duration)):''}</span></div>
+        <div class="co">${esc(ar(x.company.name))}${x.company.city? ' · '+esc(ar(x.company.city)):''} · ${esc(ar(x.company.country))}</div>
+        <div class="tags">${x.price?`<span class="badge ok">${esc(priceText(x))}</span>`:''}${x.accred?`<span class="badge ok">معتمد من ${esc(ar(ACCRED[x.accred].name))}</span>`:''}${x.delivery?`<span class="badge">${esc(ar(x.delivery))}</span>`:''}</div>
+      </a>`).join('')}</div>
+      <div class="card"><h2>الجهات في الصفحة</h2><div class="chips">${comps.map(c=>`<a class="chip" href="/wazeefa/training/companies/${c.slug}/">${esc(ar(c.name))}</a>`).join('')}</div></div>
+      <p class="src">الأسعار والمدة بتظهر بس لو الجهة ناشرتها على موقعها. آخر تحديث: ${fmtDate(UPDATED)}</p>
+    </div>`});
+}
+function keywordsIndex(){
+  const items = KEYWORDS.map(k=>({k, n:allCourses.filter(k.test).length})).filter(x=>x.n>=2);
+  return page({file:'training/keywords/index.html',
+    title:'أشهر عمليات البحث في التدريب | وظيفة',
+    desc:'الصفحات اللي بتجاوب على أشهر عمليات البحث عن التدريب والكورسات في مصر والسعودية.',
+    canonical:BASE+'/training/keywords/',
+    body:`<div class="wrap">
+      <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / أشهر عمليات البحث</p>
+      <h1>أشهر عمليات البحث</h1>
+      <p class="pre">كل صفحة هنا بتجاوب على سؤال بيتكرر في البحث، بمحتوى حقيقي من الجهات نفسها: مين بيقدّم، وبكام، وكام مدة، ومعتمد من مين.</p>
+      <div class="grid">${items.map(x=>`<a class="tile" href="/wazeefa/training/keywords/${x.k.slug}/">${esc(x.k.h)}<br><span class="muted">${digits(x.n)} كورس</span></a>`).join('')}</div>
+      <p class="src">آخر تحديث: ${fmtDate(UPDATED)}</p>
+    </div>`});
+}
+
 // ===== صفحة السعودية =====
 function saudiPage(){
   const ksa = DATA.companies.filter(c=>c.country==='السعودية');
@@ -572,6 +627,8 @@ files.push(companiesIndex());
 files.push(coursesIndex());
 files.push(methodology());
 files.push(saudiPage());
+files.push(keywordsIndex());
+for (const k of KEYWORDS) { const f = keywordPage(k); if (f) files.push(f); }
 files.push(accreditationIndex());
 for (const k of Object.keys(ACCRED)) files.push(accreditationPage(k));
 for (const c of DATA.companies) files.push(companyPage(c));
@@ -580,10 +637,11 @@ for (const x of allCourses) files.push(coursePage(x));
 // خريطة الموقع: إضافة الروابط الجديدة فقط
 const smPath = path.join(ROOT, 'sitemap.xml');
 let sm = fs.readFileSync(smPath, 'utf8');
-const urls = ['/training/companies/','/training/courses/','/training/methodology/','/training/accreditation/','/training/saudi/']
+const urls = ['/training/companies/','/training/courses/','/training/methodology/','/training/accreditation/','/training/saudi/','/training/keywords/']
   .concat(DATA.companies.map(c => '/training/companies/' + c.slug + '/'))
   .concat(allCourses.map(x => '/training/courses/' + x.slug + '/'))
-  .concat(Object.keys(ACCRED).map(k => '/training/accreditation/' + k + '/'));
+  .concat(Object.keys(ACCRED).map(k => '/training/accreditation/' + k + '/'))
+  .concat(KEYWORDS.map(k => '/training/keywords/' + k.slug + '/'));
 let added = 0;
 const parts = urls.map(u => {
   const loc = BASE + u;

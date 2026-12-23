@@ -41,7 +41,7 @@
     <p class="muted" id="count"></p>
   </div>
   <script>
-  (function(){
+  document.addEventListener('DOMContentLoaded',function(){
     var q=document.getElementById('q'), cards=[].slice.call(document.querySelectorAll('[data-s]'));
     var cnt=document.getElementById('count'), chips=[].slice.call(document.querySelectorAll('.chip[data-k]'));
     var state={f:'',c:''};
@@ -74,7 +74,7 @@
     });
     q.addEventListener('input',apply);
     apply();
-  })();
+  });
   </script>
       <div class="list"><a class="card jobcard" data-s="دبلومة الموارد البشرية إتش آر باسبورت القاهرة مصر إدارة ومشاريع" data-f="management" data-c="مصر" href="/wazeefa/training/courses/hr-passport-01/" style="display:block;color:inherit">
       <div class="jobtop"><h3>دبلومة الموارد البشرية</h3><span class="when">سبعة أجزاء أساسية وإضافات، مع مشروع تخرج</span></div>

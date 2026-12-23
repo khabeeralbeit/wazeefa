@@ -233,7 +233,7 @@ function filterBar(kind){
     <p class="muted" id="count"></p>
   </div>
   <script>
-  (function(){
+  document.addEventListener('DOMContentLoaded',function(){
     var q=document.getElementById('q'), cards=[].slice.call(document.querySelectorAll('[data-s]'));
     var cnt=document.getElementById('count'), chips=[].slice.call(document.querySelectorAll('.chip[data-k]'));
     var state={f:'',c:''};
@@ -266,7 +266,7 @@ function filterBar(kind){
     });
     q.addEventListener('input',apply);
     apply();
-  })();
+  });
   </script>`;
 }
 

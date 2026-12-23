@@ -36,7 +36,7 @@
     <p class="muted" id="count"></p>
   </div>
   <script>
-  (function(){
+  document.addEventListener('DOMContentLoaded',function(){
     var q=document.getElementById('q'), cards=[].slice.call(document.querySelectorAll('[data-s]'));
     var cnt=document.getElementById('count'), chips=[].slice.call(document.querySelectorAll('.chip[data-k]'));
     var state={f:'',c:''};
@@ -69,7 +69,7 @@
     });
     q.addEventListener('input',apply);
     apply();
-  })();
+  });
   </script>
       <div class="list"><a class="card jobcard" data-s="إتش آر باسبورت hr passport القاهرة مصر موارد بشرية تدريب موظفي الشركات" data-f="management" data-c="مصر" href="/wazeefa/training/companies/hr-passport/" style="display:block;color:inherit">
       <div class="jobtop"><h3>إتش آر باسبورت</h3><span class="when">٨ كورس</span></div>

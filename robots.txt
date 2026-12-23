@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://khabeeralbeit.github.io/wazeefa/sitemap.xml
+Sitemap: https://khabeeralbeit.com/wazeefa/sitemap.xml

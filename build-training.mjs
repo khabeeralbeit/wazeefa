@@ -173,7 +173,7 @@ function companiesIndex(){
     for (const c of list){
       body += `<a class="card jobcard" href="/wazeefa/training/companies/${c.slug}/" style="display:block;color:inherit">
         <div class="jobtop"><h3>${esc(ar(c.name))}</h3><span class="when">${digits(c.courses.length)} كورس</span></div>
-        <div class="co">${esc(ar(c.type))} · ${esc(ar(c.city))}</div>
+        <div class="co">${esc(ar(c.type))}${c.city? ' · '+esc(ar(c.city)):''}</div>
         <div class="tags">${(c.specialities||[]).map(s=>`<span class="badge">${esc(ar(s))}</span>`).join('')}</div>
       </a>`;
     }
@@ -207,7 +207,7 @@ function companyPage(c){
     body:`<div class="wrap">
       <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / <a href="/wazeefa/training/companies/">شركات التدريب والاستشارات</a> / ${esc(ar(c.name))}</p>
       <h1>${esc(ar(c.name))}</h1>
-      <div class="tags"><span class="badge ok">${esc(ar(c.type))}</span><span class="badge">${esc(ar(c.city))}</span><span class="badge">${esc(ar(c.country))}</span>${(c.specialities||[]).map(s=>`<span class="badge">${esc(ar(s))}</span>`).join('')}</div>
+      <div class="tags"><span class="badge ok">${esc(ar(c.type))}</span>${c.city?`<span class="badge">${esc(ar(c.city))}</span>`:''}<span class="badge">${esc(ar(c.country))}</span>${(c.specialities||[]).map(s=>`<span class="badge">${esc(ar(s))}</span>`).join('')}</div>
       <div class="card"><h2>عن الشركة</h2><p class="pre">${esc(ar(c.about))}</p></div>
       <div class="card"><h2>الخدمات</h2><ul class="svc">${(c.services||[]).map(s=>`<li>${esc(ar(s))}</li>`).join('')}</ul></div>
       <div class="card"><h2>العنوان وطرق التواصل</h2>
@@ -241,7 +241,7 @@ function coursesIndex(){
     if (!comps.length) continue;
     body += `<h2>${FLAG[comps[0].cc]||''} ${k}</h2>`;
     for (const c of comps){
-      body += `<h3 class="prov"><a href="/wazeefa/training/companies/${c.slug}/">${esc(ar(c.name))}</a> <span class="muted">— ${esc(ar(c.city))}</span></h3><div class="list">`;
+      body += `<h3 class="prov"><a href="/wazeefa/training/companies/${c.slug}/">${esc(ar(c.name))}</a> ${c.city?`<span class="muted">— ${esc(ar(c.city))}</span>`:''}</h3><div class="list">`;
       for (const x of c.courses){
         body += `<a class="card jobcard" href="/wazeefa/training/courses/${x.slug}/" style="display:block;color:inherit">
           <div class="jobtop"><h3>${esc(ar(x.title))}</h3><span class="when">${x.duration?esc(ar(x.duration)):''}</span></div>
@@ -264,7 +264,7 @@ function coursePage(x){
   const related = c.courses.filter(y => y.slug !== x.slug).slice(0,4);
   const rows = [
     ['الجهة المقدّمة', `<a href="/wazeefa/training/companies/${c.slug}/">${esc(ar(c.name))}</a>`],
-    ['المدينة والدولة', esc(ar(c.city)) + '، ' + esc(ar(c.country))],
+    ['المدينة والدولة', (c.city? esc(ar(c.city)) + '، ' : '') + esc(ar(c.country))],
     ['المدة', esc(durText(x))],
     ['طريقة الدراسة', esc(delText(x))],
     ['السعر', esc(priceText(x)) + (x.old_price ? ` <span class="muted">(كان ${esc(ar(x.old_price))} ${esc(ar(x.currency))})</span>` : '')],

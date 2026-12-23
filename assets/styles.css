@@ -210,3 +210,9 @@ h3{font-size:1rem; font-weight:600}
 .adslot{display:none!important}
 .adslot.filled,.adslot:has(iframe){display:block!important}
 .adslot span{display:none}
+
+/* ضبط رأس القسم وكروت الملفات */
+.secthead{gap:8px}
+.secthead .count{margin-inline-start:8px; background:#eef2f6; border:1px solid #e0e7ef; color:#43536a;
+  padding:1px 10px; border-radius:999px; font-size:.76rem; white-space:nowrap}
+@media(min-width:760px){ .filegrid{grid-template-columns:repeat(auto-fill,minmax(300px,1fr)); align-items:start} }

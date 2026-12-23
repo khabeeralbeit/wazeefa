@@ -106,7 +106,7 @@ function summary(x){
 }
 
 const COUNTRY_ORDER = ['مصر','السعودية','الإمارات','الكويت','قطر','عُمان','البحرين'];
-const FLAG = {eg:'🇪🇬',sa:'🇸🇦',ae:'🇦🇪',kw:'🇰🇼',qa:'🇶🇦',om:'🇴🇲',bh:'🇧🇭'};
+
 
 // فهرسة الكورسات
 let allCourses = [];
@@ -165,11 +165,11 @@ function companiesIndex(){
     <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / شركات التدريب والاستشارات</p>
     <h1>شركات التدريب والاستشارات</h1>
     <p class="pre">كل شركة هنا ليها صفحة بمجالها، وخدماتها، والعنوان وطرق التواصل اللي هي منشورة على موقعها الرسمي. الترتيب حسب الدولة.</p>
-    <div class="chips">${countries.map(k => `<a class="chip" href="#${DATA.companies.find(c=>c.country===k).cc}">${FLAG[DATA.companies.find(c=>c.country===k).cc]||''} ${k}</a>`).join('')}</div>`;
+    <div class="chips">${countries.map(k => `<a class="chip" href="#${DATA.companies.find(c=>c.country===k).cc}">${k}</a>`).join('')}</div>`;
   for (const k of countries){
     const list = DATA.companies.filter(c => c.country === k);
     const cc = list[0].cc;
-    body += `<h2 id="${cc}">${FLAG[cc]||''} ${k}</h2><div class="list">`;
+    body += `<h2 id="${cc}">${k}</h2><div class="list">`;
     for (const c of list){
       body += `<a class="card jobcard" href="/wazeefa/training/companies/${c.slug}/" style="display:block;color:inherit">
         <div class="jobtop"><h3>${esc(ar(c.name))}</h3><span class="when">${digits(c.courses.length)} كورس</span></div>
@@ -239,7 +239,7 @@ function coursesIndex(){
   for (const k of countries){
     const comps = DATA.companies.filter(c => c.country === k && c.courses.length);
     if (!comps.length) continue;
-    body += `<h2>${FLAG[comps[0].cc]||''} ${k}</h2>`;
+    body += `<h2>${k}</h2>`;
     for (const c of comps){
       body += `<h3 class="prov"><a href="/wazeefa/training/companies/${c.slug}/">${esc(ar(c.name))}</a> ${c.city?`<span class="muted">— ${esc(ar(c.city))}</span>`:''}</h3><div class="list">`;
       for (const x of c.courses){

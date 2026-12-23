@@ -220,6 +220,7 @@ function hub(){
       <div class="grid">
         <a class="tile" href="/wazeefa/training/companies/">شركات التدريب والاستشارات</a>
         <a class="tile" href="/wazeefa/training/courses/">الكورسات والدبلومات المعتمدة</a>
+        <a class="tile" href="/wazeefa/training/saudi/">التدريب في السعودية</a>
         <a class="tile" href="/wazeefa/training/accreditation/">جهات الاعتماد</a>
         <a class="tile" href="/wazeefa/training/methodology/">المصادر والمراجعة</a>
       </div>
@@ -470,6 +471,63 @@ function coursePage(x){
   });
 }
 
+
+// ===== صفحة السعودية =====
+function saudiPage(){
+  const ksa = DATA.companies.filter(c=>c.country==='السعودية');
+  const ksaCourses = allCourses.filter(x=>x.company.country==='السعودية');
+  const gov = ksa.filter(c=>c.type.includes('حكومية')||c.type.includes('مبادرة'));
+  const priv = ksa.filter(c=>!(c.type.includes('حكومية')||c.type.includes('مبادرة')));
+  const emp = ksaCourses.filter(x=>x.employment);
+  const jobFields = ['finance','safety','hr','management','technical','data'];
+  const card = c => `<a class="card jobcard" href="/wazeefa/training/companies/${c.slug}/" style="display:block;color:inherit">
+      <div class="jobtop"><h3>${esc(ar(c.name))}</h3><span class="when">${digits(c.courses.length)} كورس</span></div>
+      <div class="co">${esc(ar(c.type))}${c.city? ' · '+esc(ar(c.city)):''}</div>
+      <div class="tags">${(c.specialities||[]).slice(0,3).map(x=>`<span class="badge">${esc(ar(x))}</span>`).join('')}</div></a>`;
+  const cities = [...new Set(priv.map(c=>c.city).filter(Boolean))];
+  return page({file:'training/saudi/index.html',
+    title:'التدريب في السعودية — جهات معتمدة وكورسات ودعم حكومي | وظيفة',
+    desc:'دليل جهات التدريب المعتمدة في السعودية (الرياض وجدة والدمام والخبر)، وكورسات مرتبطة بسوق العمل، والتدريب المنتهي بالتوظيف، وبرامج الدعم الحكومي.',
+    canonical: BASE + '/training/saudi/',
+    body:`<div class="wrap">
+      <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / السعودية</p>
+      <h1>التدريب في السعودية</h1>
+      <p class="pre">السعودية هي السوق التاني عندنا بعد مصر. الصفحة دي بتجمع كل حاجة تخص التدريب هناك: الجهات الحكومية والمبادرات اللي بتدعم التدريب، والجهات المرخّصة، والكورسات المرتبطة بسوق العمل، والبرامج اللي بتوظّف بعد التدريب — ودي اللي بتفرق لأي حد بيفكر يسافر.</p>
+      <div class="stats">
+        <div class="stat"><b>${digits(ksa.length)}</b><span>جهة سعودية</span></div>
+        <div class="stat"><b>${digits(ksaCourses.length)}</b><span>كورس وبرنامج</span></div>
+        <div class="stat"><b>${digits(cities.length)}</b><span>مدن</span></div>
+      </div>
+      <h2>جهات حكومية ومبادرات</h2>
+      <p class="muted">دي مش شركات تدريب، دي الجهات اللي بتمنح الترخيص أو بتدعم التدريب أو بتدير برامج تأهيل كبرى.</p>
+      <div class="list">${gov.map(card).join('')}</div>
+      <h2>التدريب المنتهي بالتوظيف</h2>
+      <p class="muted">برامج بتجمع التدريب مع فرصة عمل أو مكافأة أثناء التدريب. دي أهم حاجة للمتدرب اللي عايز يشتغل بعد الكورس.</p>
+      <div class="list">${emp.map(x=>`<a class="card jobcard" href="/wazeefa/training/courses/${x.slug}/" style="display:block;color:inherit">
+        <div class="jobtop"><h3>${esc(ar(x.title))}</h3><span class="when">${x.duration?esc(ar(x.duration)):''}</span></div>
+        <div class="co">${esc(ar(x.company.name))}</div></a>`).join('') || '<div class="empty">مفيش برامج منشورة في الجزء ده لسه.</div>'}</div>
+      <h2>جهات التدريب والاستشارات</h2>
+      <div class="list">${priv.map(card).join('')}</div>
+      <h2>كورسات مرتبطة بسوق العمل السعودي</h2>
+      ${jobFields.map(f=>{
+        const list = ksaCourses.filter(x=>x.field===f);
+        if(!list.length) return '';
+        return `<h3 class="prov">${FIELD[f].name} <span class="muted">— ${digits(list.length)} كورس</span></h3>
+        <div class="list">${list.slice(0,8).map(x=>`<a class="card jobcard" href="/wazeefa/training/courses/${x.slug}/" style="display:block;color:inherit">
+          <div class="jobtop"><h3>${esc(ar(x.title))}</h3><span class="when">${x.price?esc(priceText(x)):''}</span></div>
+          <div class="co">${esc(ar(x.company.name))}</div></a>`).join('')}</div>`;
+      }).join('')}
+      <div class="card"><h2>قبل ما تدفع</h2>
+        <ul class="svc">
+          <li>الأسعار والمدة بتظهر بس لو الجهة ناشرتها على موقعها، وغير كده مكتوب «غير معلن».</li>
+          <li>الاعتماد مهم: شهادة معتمدة من المؤسسة العامة للتدريب التقني والمهني غير شهادة مركز خاص.</li>
+          <li>برامج «التدريب المنتهي بالتوظيف» بتختلف شروطها، واتأكد من الجهة نفسها قبل التسجيل.</li>
+        </ul>
+      </div>
+      <p class="src">آخر تحديث: ${fmtDate(UPDATED)}</p>
+    </div>`});
+}
+
 // ===== المنهجية =====
 
 function methodology(){
@@ -513,6 +571,7 @@ files.push(hub());
 files.push(companiesIndex());
 files.push(coursesIndex());
 files.push(methodology());
+files.push(saudiPage());
 files.push(accreditationIndex());
 for (const k of Object.keys(ACCRED)) files.push(accreditationPage(k));
 for (const c of DATA.companies) files.push(companyPage(c));
@@ -521,7 +580,7 @@ for (const x of allCourses) files.push(coursePage(x));
 // خريطة الموقع: إضافة الروابط الجديدة فقط
 const smPath = path.join(ROOT, 'sitemap.xml');
 let sm = fs.readFileSync(smPath, 'utf8');
-const urls = ['/training/companies/','/training/courses/','/training/methodology/','/training/accreditation/']
+const urls = ['/training/companies/','/training/courses/','/training/methodology/','/training/accreditation/','/training/saudi/']
   .concat(DATA.companies.map(c => '/training/companies/' + c.slug + '/'))
   .concat(allCourses.map(x => '/training/courses/' + x.slug + '/'))
   .concat(Object.keys(ACCRED).map(k => '/training/accreditation/' + k + '/'));

@@ -3133,6 +3133,345 @@
      "source": "https://www.aus.edu/sba/department-of-management-strategy-and-entrepreneurship/master-of-business-administration"
     }
    ]
+  },
+  {
+   "slug": "afssac",
+   "name": "معهد أكاديمية العرب للإطفاء والسلامة والأمن الصناعي",
+   "latin": "AFSSAC",
+   "type": "معهد تدريب عالي",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "جدة",
+   "address": "جدة، المملكة العربية السعودية",
+   "phones": [
+    "0126365915",
+    "0126370448",
+    "+966535302302"
+   ],
+   "emails": [
+    "info@afssac.edu.sa"
+   ],
+   "site": "https://afssac.edu.sa/",
+   "specialities": [
+    "سلامة وصحة مهنية",
+    "فني ومهني"
+   ],
+   "fields": [
+    "safety",
+    "technical"
+   ],
+   "services": [
+    "دورات الإطفاء والسلامة",
+    "دورات الأمن الصناعي",
+    "تأهيل ضباط الإطفاء",
+    "دورات تطويرية للمهنيين"
+   ],
+   "about": "معهد عالٍ للتدريب في جدة متخصص في الإطفاء والسلامة والأمن الصناعي، ويقدّم دورات تطويرية في الإطفاء بمستوياتها المختلفة من الإطفائي إلى ضابط الإطفاء، وهو مرخّص ضمن منظومة التدريب الأهلي للمؤسسة العامة للتدريب التقني والمهني.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://afssac.edu.sa/"
+    },
+    {
+     "label": "صفحة الدورات",
+     "url": "https://afssac.edu.sa/courses"
+    },
+    {
+     "label": "صفحة التواصل",
+     "url": "https://afssac.edu.sa/contact-us"
+    }
+   ],
+   "courses": [
+    {
+     "title": "إطفائي — مستوى أول",
+     "duration": "",
+     "delivery": "حضوري في جدة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة تطويرية في الإطفاء والسلامة يقدّمها المعهد في جدة.",
+     "source": "https://afssac.edu.sa/courses"
+    },
+    {
+     "title": "إطفائي — مستوى ثاني",
+     "duration": "",
+     "delivery": "حضوري في جدة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة تطويرية في الإطفاء والسلامة يقدّمها المعهد في جدة.",
+     "source": "https://afssac.edu.sa/courses"
+    },
+    {
+     "title": "ضابط الإطفاء — مستوى أول",
+     "duration": "",
+     "delivery": "حضوري في جدة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة تطويرية في الإطفاء والسلامة يقدّمها المعهد في جدة.",
+     "source": "https://afssac.edu.sa/courses"
+    },
+    {
+     "title": "ضابط الإطفاء — مستوى ثاني",
+     "duration": "",
+     "delivery": "حضوري في جدة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة تطويرية في الإطفاء والسلامة يقدّمها المعهد في جدة.",
+     "source": "https://afssac.edu.sa/courses"
+    },
+    {
+     "title": "ضابط الإطفاء — مستوى ثالث",
+     "duration": "",
+     "delivery": "حضوري في جدة",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة تطويرية في الإطفاء والسلامة يقدّمها المعهد في جدة.",
+     "source": "https://afssac.edu.sa/courses"
+    }
+   ]
+  },
+  {
+   "slug": "hrdf",
+   "name": "صندوق تنمية الموارد البشرية (هدف)",
+   "latin": "HRDF",
+   "type": "جهة حكومية",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "",
+   "address": "",
+   "phones": [
+    "8001222030"
+   ],
+   "emails": [],
+   "site": "https://www.hrdf.org.sa/",
+   "specialities": [
+    "تطوير إداري"
+   ],
+   "fields": [
+    "corporate"
+   ],
+   "services": [
+    "برامج إرشاد وتدريب وتمكين",
+    "دعم تدريب الأفراد والمنشآت",
+    "منصة دروب للتدريب الإلكتروني",
+    "برامج دعم التوظيف والاستقرار الوظيفي"
+   ],
+   "about": "صندوق حكومي سعودي يمثل مظلة لبرامج ومنتجات الإرشاد والتدريب والتمكين، ويهدف لزيادة استقرار وتطوير القوى العاملة في سوق العمل السعودي، ويشرف على منصة دروب للتدريب الإلكتروني.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://www.hrdf.org.sa/"
+    },
+    {
+     "label": "دليل البرامج",
+     "url": "https://www.hrdf.org.sa/products-and-services/programs/"
+    }
+   ],
+   "courses": []
+  },
+  {
+   "slug": "doroob",
+   "name": "دروب — منصة التدريب الإلكتروني",
+   "latin": "Doroob",
+   "type": "جهة حكومية",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://doroob.sa/ar/",
+   "specialities": [
+    "تطوير إداري",
+    "حاسب وتقنية"
+   ],
+   "fields": [
+    "corporate",
+    "data"
+   ],
+   "services": [
+    "دورات إلكترونية مجانية",
+    "جلسات تفاعلية (ويبينار)",
+    "مسارات تدريبية",
+    "شهادات إتمام"
+   ],
+   "about": "منصة تدريب إلكتروني حكومية تابعة لصندوق تنمية الموارد البشرية، وتقدّم دورات وجلسات تفاعلية ومسارات تدريبية في الإدارة والتقنية والتسويق وغيرها، وشركاؤها الاستراتيجيون جهات حكومية سعودية.",
+   "sources": [
+    {
+     "label": "المنصة",
+     "url": "https://doroob.sa/ar/"
+    }
+   ],
+   "courses": []
+  },
+  {
+   "slug": "tvtc",
+   "name": "المؤسسة العامة للتدريب التقني والمهني",
+   "latin": "TVTC",
+   "type": "جهة حكومية",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://tvtc.gov.sa/ar",
+   "specialities": [
+    "فني ومهني",
+    "تطوير إداري"
+   ],
+   "fields": [
+    "technical",
+    "corporate"
+   ],
+   "services": [
+    "ترخيص معاهد التدريب الأهلية والرقابة عليها",
+    "برنامج التلمذة (تدريب على رأس العمل من ٦ إلى ٣٦ شهرًا)",
+    "منح الشهادات المعتمدة للبرامج"
+   ],
+   "about": "الجهة الحكومية المسؤولة عن التدريب التقني والمهني في السعودية، وترخّص معاهد التدريب الأهلية وتشرف عليها، وتدير برنامج التلمذة اللي بيجمع التدريب على رأس العمل مع مكافأة وشهادات معترف بها لمدة من ٦ إلى ٣٦ شهرًا حسب التخصص.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://tvtc.gov.sa/ar"
+    },
+    {
+     "label": "برنامج التلمذة",
+     "url": "https://tvtc.gov.sa/ar/Pages/Talmathah.aspx"
+    },
+    {
+     "label": "الاستعلام عن المعاهد المرخصة",
+     "url": "https://pt-web.tvtc.gov.sa/institutes"
+    }
+   ],
+   "courses": [
+    {
+     "title": "برنامج التلمذة",
+     "duration": "من ٦ إلى ٣٦ شهرًا حسب التخصص",
+     "delivery": "تدريب على رأس العمل",
+     "price": "",
+     "currency": "",
+     "accreditation": "شهادات معترف بها",
+     "field": "technical",
+     "employment": true,
+     "about": "برنامج تدريب على رأس العمل لدى جهات تحت إشراف متخصصين، بمكافأة أثناء التدريب وشهادات معترف بها، ويهدف لسد الفجوة بين التعليم وسوق العمل.",
+     "source": "https://tvtc.gov.sa/ar/Pages/Talmathah.aspx"
+    }
+   ]
+  },
+  {
+   "slug": "azm",
+   "name": "أكاديمية عزم لتطوير القوى العاملة",
+   "latin": "Azm",
+   "type": "مبادرة حكومية",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://www.pif.gov.sa/ar/private-sector-hub/private-sector-initiatives/azm/learners/",
+   "specialities": [
+    "تطوير إداري",
+    "فني ومهني"
+   ],
+   "fields": [
+    "corporate",
+    "technical"
+   ],
+   "services": [
+    "برامج تأهيل بشراكة مع صندوق الاستثمارات العامة",
+    "مكافآت مالية وشهادات للمتدربين",
+    "مسارات في السياحة والضيافة والتصنيع",
+    "فرص توظيف بعد التأهيل"
+   ],
+   "about": "برنامج لتطوير القوى العاملة تابع لصندوق الاستثمارات العامة السعودي، يزوّد المتعلمين بالمهارات اللي يحتاجها أصحاب العمل، مع مكافآت مالية وشهادات وفرص توظيف محتملة، ومن مساراته الجديدة السياحة والضيافة والتصنيع.",
+   "sources": [
+    {
+     "label": "صفحة البرنامج",
+     "url": "https://www.pif.gov.sa/ar/private-sector-hub/private-sector-initiatives/azm/learners/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "مسارات عزم التأهيلية",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "employment": true,
+     "about": "مسارات تأهيلية تنتهي بشهادات وفرص توظيف محتملة، منها مسار السياحة والضيافة ومسار التصنيع، وبعضها يشمل شهادات سلامة معتمدة.",
+     "source": "https://www.pif.gov.sa/ar/private-sector-hub/private-sector-initiatives/azm/learners/"
+    }
+   ]
+  },
+  {
+   "slug": "tuwaiq",
+   "name": "أكاديمية طويق",
+   "latin": "Tuwaiq Academy",
+   "type": "أكاديمية تدريب",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "الرياض",
+   "address": "الرياض، حي مطار الملك خالد، مبنى ٣٤٤٦",
+   "phones": [],
+   "emails": [],
+   "site": "https://tuwaiq.edu.sa/",
+   "specialities": [
+    "بيانات وذكاء اصطناعي",
+    "تقنية"
+   ],
+   "fields": [
+    "data"
+   ],
+   "services": [
+    "معسكرات تدريبية تقنية",
+    "برامج احترافية بشراكة مع جهات عالمية",
+    "مسار تنفيذي للقيادات",
+    "مسارات في الدرونز والروبوتات"
+   ],
+   "about": "أكاديمية تقنية في الرياض، تقدّم معسكرات وبرامج احترافية بالشراكة مع جهات عالمية في التقنيات الحديثة، ومنها مسار الطائرات غير المأهولة ومسار الروبوتات ومسار تنفيذي للقيادات، وتعلن على موقعها أعداد المسجلين ونسبة توظيف خريجي المعسكرات.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://tuwaiq.edu.sa/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "مسار الطائرات غير المأهولة (الدرونز)",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "مسار تدريبي في الطائرات غير المأهولة ضمن مسارات الأكاديمية.",
+     "source": "https://tuwaiq.edu.sa/"
+    },
+    {
+     "title": "مسار الروبوتات",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "مسار تدريبي في الروبوتات ضمن مسارات الأكاديمية.",
+     "source": "https://tuwaiq.edu.sa/"
+    }
+   ]
   }
  ]
 }

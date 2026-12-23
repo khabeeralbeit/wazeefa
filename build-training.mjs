@@ -222,6 +222,7 @@ function hub(){
         <a class="tile" href="/wazeefa/training/courses/">الكورسات والدبلومات المعتمدة</a>
         <a class="tile" href="/wazeefa/training/saudi/">التدريب في السعودية</a>
         <a class="tile" href="/wazeefa/training/keywords/">أشهر عمليات البحث</a>
+        <a class="tile" href="/wazeefa/training/dates/">الدفعات القادمة</a>
         <a class="tile" href="/wazeefa/training/accreditation/">جهات الاعتماد</a>
         <a class="tile" href="/wazeefa/training/methodology/">المصادر والمراجعة</a>
       </div>
@@ -338,7 +339,7 @@ function companyPage(c){
     body:`<div class="wrap">
       <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / <a href="/wazeefa/training/companies/">شركات التدريب والاستشارات</a> / ${esc(ar(c.name))}</p>
       <h1>${esc(ar(c.name))}</h1>
-      <div class="tags"><span class="badge ok">${esc(ar(c.type))}</span>${c.city?`<span class="badge">${esc(ar(c.city))}</span>`:''}<span class="badge">${esc(ar(c.country))}</span>${(c.specialities||[]).map(s2=>`<span class="badge">${esc(ar(s2))}</span>`).join('')}</div>
+      <div class="tags"><span class="badge ok">${esc(ar(c.type))}</span>${c.city?`<span class="badge">${esc(ar(c.city))}</span>`:''}<span class="badge">${esc(ar(c.country))}</span>${c.employment?`<span class="badge warn">فيه مسارات منتهية بالتوظيف</span>`:''}${(c.specialities||[]).map(s2=>`<span class="badge">${esc(ar(s2))}</span>`).join('')}</div>
       <div class="card"><h2>عن الشركة</h2><p class="pre">${esc(ar(c.about))}</p></div>
       <div class="card"><h2>الخدمات</h2><ul class="svc">${(c.services||[]).map(s2=>`<li>${esc(ar(s2))}</li>`).join('')}</ul></div>
       ${fields.length?`<div class="card"><h2>المجالات</h2><div class="chips">${fields.map(f=>`<a class="chip" href="/wazeefa/training/courses/?field=${f.slug}">${f.name}</a>`).join('')}</div></div>`:''}
@@ -347,6 +348,7 @@ function companyPage(c){
         <div class="kv">${contact.join('')}</div>
       </div>
       <h2>الكورسات والدبلومات (${digits(c.courses.length)})</h2>
+      ${c.courses.length?`<p><a class="btn soft" href="/wazeefa/training/companies/${c.slug}/catalog/">شوف الكتالوج كامل في صفحة واحدة</a></p>`:''}
       ${courses}
       <div class="note"><b>المصادر</b>
         <ul class="svc">${(c.sources||[{label:'الموقع الرسمي',url:c.site}]).map(s2=>`<li><a href="${esc(s2.url)}" target="_blank" rel="noopener nofollow">${esc(ar(s2.label))}</a></li>`).join('')}</ul>
@@ -590,6 +592,62 @@ function saudiPage(){
     </div>`});
 }
 
+
+// ===== كتالوج الجهة =====
+function catalogPage(c){
+  const rows = c.courses.map((x,i)=>`<tr>
+    <td>${digits(i+1)}</td>
+    <td><a href="/wazeefa/training/courses/${x.slug}/">${esc(ar(x.title))}</a></td>
+    <td>${esc(durText(x))}</td>
+    <td>${esc(delText(x))}</td>
+    <td>${esc(priceText(x))}</td>
+    <td>${x.accred? esc(ar(ACCRED[x.accred].name)) : (x.accreditation? esc(ar(x.accreditation)) : 'غير معلن')}</td>
+    <td>${x.dates&&x.dates.length? esc(ar(x.dates.join(' · '))) : '—'}</td>
+  </tr>`).join('');
+  return page({file:`training/companies/${c.slug}/catalog/index.html`,
+    title:`كتالوج كورسات ${c.name} — ${c.country} | وظيفة`,
+    desc:`كل كورسات ${c.name} المنشورة على موقعها الرسمي في صفحة واحدة: المدة وطريقة الدراسة والسعر والاعتماد.`,
+    canonical:`${BASE}/training/companies/${c.slug}/catalog/`,
+    body:`<div class="wrap">
+      <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / <a href="/wazeefa/training/companies/">شركات التدريب</a> / <a href="/wazeefa/training/companies/${c.slug}/">${esc(ar(c.name))}</a> / الكتالوج</p>
+      <h1>كتالوج كورسات ${esc(ar(c.name))}</h1>
+      <p class="muted">${esc(ar(c.type))}${c.city? ' · '+esc(ar(c.city)):''} · ${esc(ar(c.country))} · ${digits(c.courses.length)} كورس</p>
+      <div class="card">
+        <table class="tbl">
+          <thead><tr><th>#</th><th>الكورس</th><th>المدة</th><th>طريقة الدراسة</th><th>السعر</th><th>الاعتماد</th><th>الدفعة القادمة</th></tr></thead>
+          <tbody>${rows}</tbody>
+        </table>
+      </div>
+      <div class="note"><b>المصدر</b>
+        <ul class="svc">${(c.sources||[{label:'الموقع الرسمي',url:c.site}]).map(s2=>`<li><a href="${esc(s2.url)}" target="_blank" rel="noopener nofollow">${esc(ar(s2.label))}</a></li>`).join('')}</ul>
+        <p class="src">آخر تحديث: ${fmtDate(UPDATED)}</p>
+      </div>
+      <p class="src"><a href="/wazeefa/training/companies/${c.slug}/">رجوع لصفحة الجهة</a></p>
+    </div>`});
+}
+
+// ===== الدفعات القادمة =====
+function datesPage(){
+  const list = allCourses.filter(x=>x.dates && x.dates.length);
+  return page({file:'training/dates/index.html',
+    title:'الدفعات القادمة في كورسات التدريب | وظيفة',
+    desc:'الكورسات اللي جهاتها ناشرة مواعيد دفعات قادمة، بتاريخ البدء والمكان والسعر.',
+    canonical: BASE + '/training/dates/',
+    body:`<div class="wrap">
+      <p class="muted"><a href="/wazeefa/">الرئيسية</a> / <a href="/wazeefa/training/">التدريب والاستشارات</a> / الدفعات القادمة</p>
+      <h1>الدفعات القادمة</h1>
+      <p class="pre">المواعيد هنا بس للكورسات اللي جهتها ناشرة تاريخ دفعة قادمة على موقعها. الجهات اللي مش بتنشر مواعيد مش بنحط مواعيد من عندنا.</p>
+      <div class="stats"><div class="stat"><b>${digits(list.length)}</b><span>كورس بموعد معلن</span></div>
+      <div class="stat"><b>${digits([...new Set(list.map(x=>x.company.slug))].length)}</b><span>جهة</span></div></div>
+      <div class="list">${list.map(x=>`<a class="card jobcard" href="/wazeefa/training/courses/${x.slug}/" style="display:block;color:inherit">
+        <div class="jobtop"><h3>${esc(ar(x.title))}</h3><span class="badge ok">${esc(ar(x.dates.join(' · ')))}</span></div>
+        <div class="co">${esc(ar(x.company.name))}${x.company.city? ' · '+esc(ar(x.company.city)):''}</div>
+        <div class="tags">${x.price?`<span class="badge">${esc(priceText(x))}</span>`:''}${x.delivery?`<span class="badge">${esc(ar(x.delivery))}</span>`:''}</div>
+      </a>`).join('') || '<div class="empty">مفيش دفعات معلنة حاليًا.</div>'}</div>
+      <p class="src">آخر تحديث: ${fmtDate(UPDATED)}</p>
+    </div>`});
+}
+
 // ===== المنهجية =====
 
 function methodology(){
@@ -634,21 +692,23 @@ files.push(companiesIndex());
 files.push(coursesIndex());
 files.push(methodology());
 files.push(saudiPage());
+files.push(datesPage());
 files.push(keywordsIndex());
 for (const k of KEYWORDS) { const f = keywordPage(k); if (f) files.push(f); }
 files.push(accreditationIndex());
 for (const k of Object.keys(ACCRED)) files.push(accreditationPage(k));
-for (const c of DATA.companies) files.push(companyPage(c));
+for (const c of DATA.companies) { files.push(companyPage(c)); if (c.courses.length) files.push(catalogPage(c)); }
 for (const x of allCourses) files.push(coursePage(x));
 
 // خريطة الموقع: إضافة الروابط الجديدة فقط
 const smPath = path.join(ROOT, 'sitemap.xml');
 let sm = fs.readFileSync(smPath, 'utf8');
-const urls = ['/training/companies/','/training/courses/','/training/methodology/','/training/accreditation/','/training/saudi/','/training/keywords/']
+const urls = ['/training/companies/','/training/courses/','/training/methodology/','/training/accreditation/','/training/saudi/','/training/keywords/','/training/dates/']
   .concat(DATA.companies.map(c => '/training/companies/' + c.slug + '/'))
   .concat(allCourses.map(x => '/training/courses/' + x.slug + '/'))
   .concat(Object.keys(ACCRED).map(k => '/training/accreditation/' + k + '/'))
-  .concat(KEYWORDS.map(k => '/training/keywords/' + k.slug + '/'));
+  .concat(KEYWORDS.map(k => '/training/keywords/' + k.slug + '/'))
+  .concat(DATA.companies.filter(c=>c.courses.length).map(c => '/training/companies/' + c.slug + '/catalog/'));
 let added = 0;
 const parts = urls.map(u => {
   const loc = BASE + u;

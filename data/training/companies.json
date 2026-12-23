@@ -3747,7 +3747,8 @@
      "about": "برنامج تدريب على رأس العمل لدى جهات تحت إشراف متخصصين، بمكافأة أثناء التدريب وشهادات معترف بها، ويهدف لسد الفجوة بين التعليم وسوق العمل.",
      "source": "https://tvtc.gov.sa/ar/Pages/Talmathah.aspx"
     }
-   ]
+   ],
+   "employment": true
   },
   {
    "slug": "azm",
@@ -3795,7 +3796,8 @@
      "about": "مسارات تأهيلية تنتهي بشهادات وفرص توظيف محتملة، منها مسار السياحة والضيافة ومسار التصنيع، وبعضها يشمل شهادات سلامة معتمدة.",
      "source": "https://www.pif.gov.sa/ar/private-sector-hub/private-sector-initiatives/azm/learners/"
     }
-   ]
+   ],
+   "employment": true
   },
   {
    "slug": "tuwaiq",
@@ -4553,7 +4555,8 @@
      "about": "دورة من كتالوج المعهد المنشور على موقعه.",
      "source": "https://sktc.edu.sa/ar/الدورات"
     }
-   ]
+   ],
+   "employment": true
   },
   {
    "slug": "eti",

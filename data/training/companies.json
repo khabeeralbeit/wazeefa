@@ -3232,6 +3232,11 @@
      "about": "برامج معتمدة من جمعية إدارة الموارد البشرية الأمريكية تُقدَّم في مكاتب الشركة بالخليج.",
      "source": "https://www.meirc.com/"
     }
+   ],
+   "cities": [
+    "دبي",
+    "أبوظبي",
+    "الرياض"
    ]
   },
   {
@@ -3289,6 +3294,10 @@
      "about": "برامج موارد بشرية بشهادات دولية، وتقدّم حضوريًا وأونلاين ومدمج.",
      "source": "https://www.tharwah.edu.sa/"
     }
+   ],
+   "cities": [
+    "الرياض",
+    "الدمام"
    ]
   },
   {
@@ -4331,6 +4340,368 @@
      "field": "languages",
      "about": "دورات لغة إنجليزية ضمن مسارات التعليم التنفيذي.",
      "source": "https://eslsca.edu.eg/executive-education/individual-and-organizational"
+    }
+   ]
+  },
+  {
+   "slug": "sktc",
+   "name": "معهد ساس الخبر العالي للتدريب",
+   "latin": "SAS Training",
+   "type": "معهد تدريب عالي",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "الخبر",
+   "cities": [
+    "الخبر"
+   ],
+   "address": "٤٢٥٣ طريق الملك فهد، الخبر، المملكة العربية السعودية",
+   "phones": [],
+   "emails": [],
+   "site": "https://sktc.edu.sa/ar",
+   "specialities": [
+    "بيانات وذكاء اصطناعي",
+    "سلامة وصحة مهنية",
+    "تطوير إداري",
+    "فني ومهني"
+   ],
+   "fields": [
+    "data",
+    "safety",
+    "management",
+    "technical"
+   ],
+   "services": [
+    "دورات معتمدة دوليًا",
+    "دبلومات ومسارات منتهية بالتوظيف",
+    "برامج مخصصة للشركات والجهات الحكومية",
+    "استشارات وحلول أعمال"
+   ],
+   "about": "معهد عالٍ للتدريب في الخبر على طريق الملك فهد، ويقول إن له فروعًا في خمس دول، ويقدّم دورات معتمدة دوليًا في الأمن السيبراني والذكاء الاصطناعي وأنظمة الجودة والبيئة والطاقة، ودبلومات ومسارات منتهية بالتوظيف، وبرامج مخصصة للشركات والجهات الحكومية.",
+   "sources": [
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://sktc.edu.sa/ar"
+    },
+    {
+     "label": "كتالوج الدورات",
+     "url": "https://sktc.edu.sa/ar/الدورات"
+    }
+   ],
+   "courses": [
+    {
+     "title": "الذكاء الاصطناعي في بيئة العمل",
+     "duration": "٣ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "كبير مدراء التعافي من الكوارث",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "فاحص جنائي رقمي متقدم",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "القرصان الأخلاقي المتقدم",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "محترف اختبار الاختراق المتقدم",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "مدير الأمن السيبراني المتقدم",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "دورة الأمن السيبراني التأسيسية",
+     "duration": "يومان",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "data",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "كبير مدققي أنظمة التنمية المستدامة",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "كبير منفذي أنظمة التنمية المستدامة",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "management",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "كبير مدققي الأنظمة البيئية",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "كبير منفذي الأنظمة البيئية",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "دورة تأسيسية في الإدارة البيئية",
+     "duration": "يومان",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "كبير مدققي أنظمة إدارة الطاقة",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "technical",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "كبير منفذي أنظمة إدارة الطاقة",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "technical",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    },
+    {
+     "title": "كبير مدققي أنظمة العمليات الأمنية",
+     "duration": "٥ أيام",
+     "delivery": "المواعيد حسب الطلب",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "safety",
+     "about": "دورة من كتالوج المعهد المنشور على موقعه.",
+     "source": "https://sktc.edu.sa/ar/الدورات"
+    }
+   ]
+  },
+  {
+   "slug": "eti",
+   "name": "معهد انهانس للتدريب",
+   "latin": "Enhance Training Institute",
+   "type": "معهد تدريب",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "الدمام",
+   "cities": [
+    "الدمام"
+   ],
+   "address": "مبنى ٦٧٨٥، شارع عمر بن الخطاب، ٣١٥١ حي الفيحاء، الدمام ٣٢٤٤١",
+   "phones": [
+    "+966551334742",
+    "+966550029929"
+   ],
+   "emails": [
+    "enhance@eti.sa"
+   ],
+   "site": "https://eti.sa/ar",
+   "specialities": [
+    "موارد بشرية",
+    "تطوير إداري",
+    "محاسبة ومالية"
+   ],
+   "fields": [
+    "hr",
+    "corporate",
+    "finance"
+   ],
+   "services": [
+    "برامج معتمدة دوليًا بالعربية والإنجليزية",
+    "برامج الموارد البشرية والتسويق والتقنية",
+    "تدريب مؤسسي",
+    "حجز مقاعد مباشر للبرامج المسعّرة"
+   ],
+   "about": "معهد تدريب في الدمام بحي الفيحاء، يعمل في بناء القدرات منذ ٢٨ عامًا، ويقول إنه درّب أكثر من ١٥ ألف متدرب وأكثر من ١٠٠ عميل، ويقدّم نحو ٨٠ برنامجًا سنويًا في الموارد البشرية والإدارة والمالية والتسويق والتقنية، وبعض برامجه بأسعار معلنة تشمل ضريبة القيمة المضافة.",
+   "sources": [
+    {
+     "label": "دليل البرامج",
+     "url": "https://eti.sa/ar/courses"
+    },
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://eti.sa/ar"
+    }
+   ],
+   "courses": [
+    {
+     "title": "محترف التسويق الرقمي المعتمد",
+     "duration": "",
+     "delivery": "",
+     "price": "10,500",
+     "currency": "ريال",
+     "accreditation": "",
+     "field": "corporate",
+     "dates": [
+      "يبدأ ٢٤ ديسمبر ٢٠٢٦"
+     ],
+     "about": "برنامج معتمد في التسويق الرقمي، بسعر معلن شامل ضريبة القيمة المضافة.",
+     "source": "https://eti.sa/ar/courses"
+    },
+    {
+     "title": "الشهادة الاحترافية في الذكاء الاصطناعي في الموارد البشرية",
+     "duration": "",
+     "delivery": "",
+     "price": "22,000",
+     "currency": "ريال",
+     "accreditation": "",
+     "field": "hr",
+     "dates": [
+      "يبدأ ٩ يناير ٢٠٢٧"
+     ],
+     "about": "برنامج في تطبيقات الذكاء الاصطناعي في الموارد البشرية، بسعر معلن شامل الضريبة.",
+     "source": "https://eti.sa/ar/courses"
+    },
+    {
+     "title": "محترف قنوات التواصل الاجتماعي بالذكاء الاصطناعي",
+     "duration": "",
+     "delivery": "",
+     "price": "3,000",
+     "currency": "ريال",
+     "accreditation": "",
+     "field": "corporate",
+     "dates": [
+      "يبدأ ١٨ يناير ٢٠٢٧"
+     ],
+     "about": "برنامج في إدارة قنوات التواصل الاجتماعي بأدوات الذكاء الاصطناعي.",
+     "source": "https://eti.sa/ar/courses"
+    }
+   ]
+  },
+  {
+   "slug": "hekma",
+   "name": "معهد حكمة للتدريب",
+   "latin": "Hekma Institute",
+   "type": "معهد تدريب",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "الخبر",
+   "cities": [
+    "الخبر"
+   ],
+   "address": "الخبر، المملكة العربية السعودية",
+   "phones": [
+    "+966920014205"
+   ],
+   "emails": [],
+   "site": "https://hi.edu.sa/ar",
+   "specialities": [
+    "تدريب موظفي الشركات",
+    "تطوير إداري",
+    "بيانات وذكاء اصطناعي"
+   ],
+   "fields": [
+    "corporate",
+    "management",
+    "data"
+   ],
+   "services": [
+    "تدريب مؤسسي مصمم حسب المنشأة",
+    "تحليل احتياج وتنفيذ وقياس أثر",
+    "تدريب في المعهد أو في موقع المنشأة أو افتراضي",
+    "تقديم بالعربية أو الإنجليزية"
+   ],
+   "about": "معهد في الخبر تأسس سنة ٢٠٢٠، متخصص في التدريب المؤسسي للمنشآت السعودية في قطاعات النفط والغاز والبتروكيماويات والإنشاءات والتصنيع والرعاية الصحية، ويعلن على موقعه كتالوجًا يضم ٢٠٨ برامج في الذكاء الاصطناعي والأتمتة والهندسة والسلامة والإدارة.",
+   "sources": [
+    {
+     "label": "البرامج التدريبية",
+     "url": "https://hi.edu.sa/ar/programs"
+    },
+    {
+     "label": "الموقع الرسمي",
+     "url": "https://hi.edu.sa/ar"
+    }
+   ],
+   "courses": [
+    {
+     "title": "برنامج تطوير القيادة",
+     "duration": "",
+     "delivery": "حضوري أو افتراضي",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "field": "corporate",
+     "about": "برنامج تطوير قيادي معلن في كتالوج المعهد.",
+     "source": "https://hi.edu.sa/ar/programs"
     }
    ]
   }

@@ -205,3 +205,8 @@ h3{font-size:1rem; font-weight:600}
 .dlbtn:hover{background:var(--brand2); color:#fff}
 .empty-note{display:none; padding:var(--s3); text-align:center; color:var(--muted); background:#fff; border:1px dashed var(--line); border-radius:var(--radius-lg)}
 .no-ads-gap{padding:0}
+
+/* الإعلانات: متظهرش غير لما إعلان يترسم جواها فعلًا */
+.adslot{display:none!important}
+.adslot.filled,.adslot:has(iframe){display:block!important}
+.adslot span{display:none}

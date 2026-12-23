@@ -2458,6 +2458,94 @@
     }
    ],
    "courses": []
+  },
+  {
+   "slug": "auc",
+   "name": "الجامعة الأمريكية بالقاهرة — كلية أونسي ساويرس لإدارة الأعمال",
+   "latin": "AUC",
+   "type": "جامعة",
+   "country": "مصر",
+   "cc": "eg",
+   "city": "القاهرة الجديدة",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://www.aucegypt.edu/academics/graduate-programs/business-administration-mba",
+   "specialities": [
+    "MBA ودراسات عليا",
+    "تطوير إداري"
+   ],
+   "services": [
+    "ماجستير إدارة أعمال",
+    "برامج دراسات عليا في إدارة الأعمال"
+   ],
+   "about": "كلية إدارة الأعمال بالجامعة الأمريكية بالقاهرة، وتقدّم برنامج ماجستير إدارة الأعمال (MBA) اللي بتوصفه الجامعة على موقعها بأنه بيبني المهارات الإدارية الأساسية والتحليلية والتقنية اللازمة للعمل في الإدارة، وبيمشي على معايير ومناهج دولية.",
+   "fields": [
+    "mba"
+   ],
+   "sources": [
+    {
+     "label": "صفحة برنامج الماجستير",
+     "url": "https://www.aucegypt.edu/academics/graduate-programs/business-administration-mba"
+    }
+   ],
+   "courses": [
+    {
+     "title": "ماجستير إدارة أعمال",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "",
+     "about": "برنامج ماجستير إدارة الأعمال بكلية أونسي ساويرس لإدارة الأعمال، على معايير ومناهج دولية حسب وصف الجامعة.",
+     "source": "https://www.aucegypt.edu/academics/graduate-programs/business-administration-mba",
+     "field": "mba"
+    }
+   ]
+  },
+  {
+   "slug": "kfupm",
+   "name": "جامعة الملك فهد للبترول والمعادن — كلية إدارة الأعمال",
+   "latin": "KFUPM",
+   "type": "جامعة",
+   "country": "السعودية",
+   "cc": "sa",
+   "city": "",
+   "address": "",
+   "phones": [],
+   "emails": [],
+   "site": "https://kbs.kfupm.edu.sa/mba/program-overview/",
+   "specialities": [
+    "MBA ودراسات عليا",
+    "تطوير إداري"
+   ],
+   "services": [
+    "ماجستير إدارة أعمال",
+    "برامج دراسات عليا في إدارة الأعمال"
+   ],
+   "about": "كلية إدارة الأعمال بجامعة الملك فهد للبترول والمعادن. برنامج الماجستير فيها بدأ سنة ١٩٧٥ ويوصفه الموقع بأنه من أقدم برامج الماجستير في المنطقة، وحصلت الكلية على اعتماد الجمعية الدولية لتطوير كليات إدارة الأعمال سنة ٢٠٠٢.",
+   "fields": [
+    "mba"
+   ],
+   "sources": [
+    {
+     "label": "صفحة البرنامج",
+     "url": "https://kbs.kfupm.edu.sa/mba/program-overview/"
+    }
+   ],
+   "courses": [
+    {
+     "title": "ماجستير إدارة أعمال",
+     "duration": "",
+     "delivery": "",
+     "price": "",
+     "currency": "",
+     "accreditation": "معتمد من الجمعية الدولية لتطوير كليات إدارة الأعمال",
+     "about": "برنامج ماجستير إدارة أعمال بدأ سنة ١٩٧٥، والكلية معتمدة من الجمعية الدولية لتطوير كليات إدارة الأعمال منذ ٢٠٠٢.",
+     "source": "https://kbs.kfupm.edu.sa/mba/program-overview/",
+     "field": "mba"
+    }
+   ]
   }
  ]
 }

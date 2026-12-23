@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>حاسبة اشتراكات التأمينات — مصر | وظيفة</title>
+<meta name="description" content="احسب حصة صاحب العمل والمؤمن عليه شهريًا وفق قانون التأمينات ١٤٨ لسنة ٢٠١٩.">
+<link rel="canonical" href="https://khabeeralbeit.com/wazeefa/hr-tools/egy-insurance/">
+<meta property="og:title" content="حاسبة اشتراكات التأمينات — مصر | وظيفة">
+<meta property="og:description" content="احسب حصة صاحب العمل والمؤمن عليه شهريًا وفق قانون التأمينات ١٤٨ لسنة ٢٠١٩.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#0f6b5c">
+<link rel="manifest" href="/wazeefa/manifest.webmanifest">
+<link rel="icon" href="/wazeefa/icons/icon-192.png">
+<link rel="apple-touch-icon" href="/wazeefa/icons/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/wazeefa/assets/styles.css?v=20261223g">
+
+<script async src="https://pagead2.googlesyndication.com/pagead/js/adsbygoogle.js?client=ca-pub-4118549984665069" crossorigin="anonymous"></script>
+
+</head>
+<body>
+<header class="top">
+  <a class="brand" href="/wazeefa/"><span class="logo">و</span><span>وظيفة</span></a>
+  <nav class="mainnav"><a href="/wazeefa/">الرئيسية</a><a href="/wazeefa/jobs/workers/">وظايف عمال وحرفيين</a><a href="/wazeefa/jobs/from-home/">وظايف من البيت</a><a href="/wazeefa/jobs/remote/">وظايف عن بعد</a><a href="/wazeefa/jobs/abroad/">وظايف بالخارج</a><a href="/wazeefa/training/">كورسات تدريب</a><a href="/wazeefa/freelancers/">فريلانسرز</a></nav>
+  
+</header>
+<main><div class="wrap">
+  <p class="muted"><a href="/wazeefa/hr-tools/">مكتبة الموارد البشرية</a> / حاسبة التأمينات (مصر)</p>
+  <h1>حاسبة اشتراكات التأمينات — مصر</h1><div class="adslot ad-leader" aria-hidden="true"><span>مساحة إعلانية</span></div>
+  <p class="muted">Egypt Social Insurance Calculator</p>
+  <div class="card"><p class="pre">قانون التأمينات الاجتماعية والمعاشات رقم ١٤٨ لسنة ٢٠١٩: حصة صاحب العمل ١٢٪ من أجر المؤمن عليه، وحصة المؤمن عليه ٩٪ شهريًا في فرع الشيخوخة والعجز والوفاة. النسب بتزيد ١٪ كل سبع سنين من تاريخ العمل بالقانون، مناصفة بين الطرفين، وبحد أقصى ٢٦٪ إجمالًا.</p></div>
+  <div class="card">
+    <h2>احسب الاشتراك</h2>
+    <label>الأجر الشهري (جنيه) <input id="e_w" type="number" inputmode="numeric" value="6000" min="0"></label>
+    <label>نسبة صاحب العمل ٪ <input id="e_er" type="number" value="12" min="0" step="0.25"></label>
+    <label>نسبة المؤمن عليه ٪ <input id="e_ee" type="number" value="9" min="0" step="0.25"></label>
+    <button class="dlbtn" id="e_go" type="button">احسب</button>
+    <div id="e_out" class="stat" style="margin-top:12px"></div>
+  </div>
+  <h2>اللي الحاسبة دي بتغطيه</h2>
+  <ul class="pre">
+    <li>فرع الشيخوخة والعجز والوفاة (النسب الأساسية ١٢٪ + ٩٪).</li>
+    <li>فروع تانية (إصابة العمل، المرض، البطالة) لها نسب منفصلة في الجدول الرسمي — زوّدها في الخانات فوق لو بتحسبها.</li>
+    <li>الأجر الخاضع للاشتراك له حد أدنى وأقصى بيتحدث سنويًا — راجع الجدول الرسمي قبل الحساب النهائي.</li>
+  </ul>
+  <p class="src">المصدر: <a href="https://www.nosi.gov.eg/ar/Lists/NOSILibrary/2-12-2019%20%D9%83%D8%AA%D8%A7%D8%A8%20%D8%A7%D9%84%D9%82%D8%A7%D9%86%D9%88%D9%86%20%D8%A7%D9%84%D8%AC%D8%AF%D9%8A%D8%AF.pdf" rel="nofollow">قانون التأمينات الاجتماعية والمعاشات ١٤٨ لسنة ٢٠١٩ — الهيئة القومية للتأمين الاجتماعي</a> (مواد نسب الاشتراك).</p>
+</div>
+<script>(function(){var f=function(n){return Number(n).toLocaleString('ar-EG',{maximumFractionDigits:2});};
+document.getElementById('e_go').addEventListener('click',function(){
+ var w=+document.getElementById('e_w').value||0, er=+document.getElementById('e_er').value||0, ee=+document.getElementById('e_ee').value||0;
+ var a=w*er/100, b=w*ee/100;
+ document.getElementById('e_out').innerHTML='<b>'+f(b)+' جنيه</b><span>حصة المؤمن عليه ('+ee+'٪) · حصة صاحب العمل '+f(a)+' جنيه ('+er+'٪) · إجمالي الاشتراك '+f(a+b)+' جنيه · تكلفة الموظف '+f(w+a)+' جنيه</span>';
+});})();</script><div class="adslot ad-inline" aria-hidden="true"><span>مساحة إعلانية</span></div></main><div class="adslot ad-footer" aria-hidden="true"><span>مساحة إعلانية</span></div>
+<footer class="foot">
+  <div><b>وظيفة</b> — وظايف مصر والخليج — بوسيط بشري
+    <p class="muted">إحنا وسيط بين الباحث والشركة: بنعرض الوظايف وبنوصّل طلبات المتقدمين. التواصل: <a href="mailto:ahmedhr.business@gmail.com">ahmedhr.business@gmail.com</a></p>
+  </div>
+  <div class="cols">
+    <div><b>أقسام</b><a href="/wazeefa/">الرئيسية</a><a href="/wazeefa/jobs/workers/">وظايف عمال وحرفيين</a><a href="/wazeefa/jobs/from-home/">وظايف من البيت</a><a href="/wazeefa/jobs/remote/">وظايف عن بعد</a><a href="/wazeefa/jobs/abroad/">وظايف بالخارج</a><a href="/wazeefa/training/">كورسات تدريب</a><a href="/wazeefa/freelancers/">فريلانسرز</a></div>
+    <div><b>مجالات</b><a href="/wazeefa/jobs/health/">طبي وصحة</a><a href="/wazeefa/jobs/contracting/">مقاولات</a><a href="/wazeefa/jobs/education/">مدارس وتعليم</a><a href="/wazeefa/jobs/maintenance/">صيانة وأجهزة منزلية</a><a href="/wazeefa/jobs/hr/">موارد بشرية وتوظيف</a><a href="/wazeefa/jobs/security/">أمن وحراسة</a></div>
+    <div><b>قانوني</b><a href="/wazeefa/privacy/">سياسة الخصوصية</a><a href="/wazeefa/terms/">الشروط</a><a href="/wazeefa/trust/">التحقق من الوظايف</a><a href="/wazeefa/about/">عن المنصة</a></div>
+  </div>
+</footer>
+<script>(function(){var s=document.querySelectorAll('.adslot');if(!s.length||!window.MutationObserver)return;var o=new MutationObserver(function(ms){ms.forEach(function(m){var t=m.target;if(t.querySelector&&t.querySelector('iframe'))t.classList.add('filled');});});s.forEach(function(el){o.observe(el,{childList:true,subtree:true});});})();</script>
+<script>if('serviceWorker' in navigator){addEventListener('load',()=>navigator.serviceWorker.register('/wazeefa/sw.js').catch(()=>{}))}</script>
+</body></html>
